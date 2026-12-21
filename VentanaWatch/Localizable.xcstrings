@@ -1,0 +1,328 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "★ Star Point" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "★ Star Point"
+          }
+        }
+      }
+    },
+    "★ STAR POINT" : {
+
+    },
+    "⚠️ Not connected yet" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⚠️ Nog niet verbonden"
+          }
+        }
+      }
+    },
+    "🏆 Them" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🏆 Zij"
+          }
+        }
+      }
+    },
+    "🏆 Us" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🏆 Wij"
+          }
+        }
+      }
+    },
+    "📦 Queued" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "📦 In wachtrij"
+          }
+        }
+      }
+    },
+    "📦 Queued (iPhone out of range)" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "📦 In wachtrij (iPhone buiten bereik)"
+          }
+        }
+      }
+    },
+    "Advantage" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voordeel"
+          }
+        }
+      }
+    },
+    "At 40-40" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bij 40-40"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuleer"
+          }
+        }
+      }
+    },
+    "Classic advantage, no limit" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klassiek voordeel, onbeperkt"
+          }
+        }
+      }
+    },
+    "Connecting…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbinden…"
+          }
+        }
+      }
+    },
+    "Don't track serve" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Service niet bijhouden"
+          }
+        }
+      }
+    },
+    "Golden point" : {
+
+    },
+    "iPhone out of range" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone buiten bereik"
+          }
+        }
+      }
+    },
+    "New match" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nieuwe wedstrijd"
+          }
+        }
+      }
+    },
+    "One deciding point straight away" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meteen één beslissend punt"
+          }
+        }
+      }
+    },
+    "Open Ventana on your iPhone" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Ventana op je iPhone"
+          }
+        }
+      }
+    },
+    "Save rally" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rally bewaren"
+          }
+        }
+      }
+    },
+    "Serving" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serveert"
+          }
+        }
+      }
+    },
+    "Start a new match?" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nieuwe wedstrijd beginnen?"
+          }
+        }
+      }
+    },
+    "Start match" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start wedstrijd"
+          }
+        }
+      }
+    },
+    "Start workout" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start training"
+          }
+        }
+      }
+    },
+    "Stop workout" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop training"
+          }
+        }
+      }
+    },
+    "Switch server" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wissel serveerder"
+          }
+        }
+      }
+    },
+    "The current score will be cleared." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De huidige stand wordt gewist."
+          }
+        }
+      }
+    },
+    "Them" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zij"
+          }
+        }
+      }
+    },
+    "THEM" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ZIJ"
+          }
+        }
+      }
+    },
+    "Twice advantage, then one deciding point" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Twee keer voordeel, daarna één beslissend punt"
+          }
+        }
+      }
+    },
+    "Undo" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herstel"
+          }
+        }
+      }
+    },
+    "Us" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wij"
+          }
+        }
+      }
+    },
+    "US" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WIJ"
+          }
+        }
+      }
+    },
+    "VAR" : {
+
+    },
+    "Who serves first?" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie serveert eerst?"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

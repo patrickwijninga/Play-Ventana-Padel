@@ -1,0 +1,569 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05F471AF661440E9596DDB75 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 923CA36FFDF3141397E8DDC7 /* Assets.xcassets */; };
+		1A4AFB7CF0515BE47555FDA8 /* Ventana Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 6DF85E2E79DF0DA3030F9427 /* Ventana Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		222866636FBC28798D0C3D23 /* ScoreEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F51E52E05382D60F0C86F880 /* ScoreEngine.swift */; };
+		2B5E718E89F853D24F6CBD25 /* ReplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38942FC484A273E253F556D6 /* ReplayView.swift */; };
+		2BAE9056B3F84E813DA5A9FC /* PeerLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01B8B0E6361CDAEC81846BE3 /* PeerLink.swift */; };
+		3BB539C21019378BA4E5C672 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6DCFED4FF525A6DCAEB94CB1 /* Assets.xcassets */; };
+		49ECE2916AB45E034A187895 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = F2DD5286292BCD3CE886BD27 /* Localizable.xcstrings */; };
+		56863A1B7A8D9F1A650A2E3B /* MasterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC2D7F28F80A2782248163EA /* MasterView.swift */; };
+		7791252B3C3FB1D8E6A5174E /* WatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFAA139DF0D67A0F7AF11B71 /* WatchApp.swift */; };
+		7E90270ADE7B37991369ABB5 /* PhoneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24317487944CF0170F3EBA54 /* PhoneApp.swift */; };
+		8782D8B13E3102FDBC8E49A9 /* PhoneLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0C334D5CEB2AD01CC8BC6B8 /* PhoneLink.swift */; };
+		90AC7FAE325CD3CF47D61076 /* CameraRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43C977B67E77696B99B2B120 /* CameraRecorder.swift */; };
+		925316BDB08398D958A3B035 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E534494B43224A2C3B5BB384 /* Localizable.xcstrings */; };
+		B20A2A97FAEEAF9843A1BF24 /* WatchLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98671E22C55297E5F07AD25C /* WatchLink.swift */; };
+		BB2005402751100C7B573311 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 10234D47FC8326B8DDB03D3D /* InfoPlist.xcstrings */; };
+		BC396610C69FFB839E376F02 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 70B9574F591ABE90AAB5F45C /* InfoPlist.xcstrings */; };
+		BD0340DD4608FA47F85B1725 /* WatchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 704044B88E18CE9198617968 /* WatchView.swift */; };
+		C5FB9F91A236805AC54DFF85 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7385BCEDB3A94870161A401D /* RootView.swift */; };
+		E54912DF574814B32994037E /* PhoneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF318A568005DB37345CDE76 /* PhoneView.swift */; };
+		E765F906BF6B1823112A8073 /* WorkoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67E5445AB9E00EC44985E97B /* WorkoutManager.swift */; };
+		FB9C4B547EE947D4EC01E90F /* MatchModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5BFFF14318A419A1B78A0D9 /* MatchModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		431387EB7262E1CFC79B125E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 689E28097875E89B8DDAEAF5;
+			remoteInfo = "Ventana Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		269605D45C104F12CBCDC8FB /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				1A4AFB7CF0515BE47555FDA8 /* Ventana Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		01B8B0E6361CDAEC81846BE3 /* PeerLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeerLink.swift; sourceTree = "<group>"; };
+		10234D47FC8326B8DDB03D3D /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		24317487944CF0170F3EBA54 /* PhoneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneApp.swift; sourceTree = "<group>"; };
+		255359043750FF6CDE68E573 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		38942FC484A273E253F556D6 /* ReplayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReplayView.swift; sourceTree = "<group>"; };
+		43C977B67E77696B99B2B120 /* CameraRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraRecorder.swift; sourceTree = "<group>"; };
+		67E5445AB9E00EC44985E97B /* WorkoutManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutManager.swift; sourceTree = "<group>"; };
+		6DCFED4FF525A6DCAEB94CB1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6DF85E2E79DF0DA3030F9427 /* Ventana Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Ventana Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		704044B88E18CE9198617968 /* WatchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchView.swift; sourceTree = "<group>"; };
+		70B9574F591ABE90AAB5F45C /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		7385BCEDB3A94870161A401D /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		923CA36FFDF3141397E8DDC7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		98671E22C55297E5F07AD25C /* WatchLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchLink.swift; sourceTree = "<group>"; };
+		BFAA139DF0D67A0F7AF11B71 /* WatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchApp.swift; sourceTree = "<group>"; };
+		C0C334D5CEB2AD01CC8BC6B8 /* PhoneLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneLink.swift; sourceTree = "<group>"; };
+		CF318A568005DB37345CDE76 /* PhoneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneView.swift; sourceTree = "<group>"; };
+		DAE75DAE6D57EB49DCE5FEAA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E534494B43224A2C3B5BB384 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		E5BFFF14318A419A1B78A0D9 /* MatchModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchModel.swift; sourceTree = "<group>"; };
+		ECB0AA0E3D6C578BCB5897EA /* VentanaWatch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = VentanaWatch.entitlements; sourceTree = "<group>"; };
+		F2DD5286292BCD3CE886BD27 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		F51E52E05382D60F0C86F880 /* ScoreEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreEngine.swift; sourceTree = "<group>"; };
+		FC2D7F28F80A2782248163EA /* MasterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MasterView.swift; sourceTree = "<group>"; };
+		FD47BF9E63AE326DF8BA2F99 /* Ventana.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Ventana.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4F8D96030FB72D7A2214E7CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6D356B1FF3D6925879EFDB8F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2B731CEFC6751AAE0EC69B98 = {
+			isa = PBXGroup;
+			children = (
+				AF7D95F1561D348643C42D12 /* Ventana */,
+				E99D8567C053C919944F3324 /* VentanaWatch */,
+				86024CAD1E83101D97359D73 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		86024CAD1E83101D97359D73 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FD47BF9E63AE326DF8BA2F99 /* Ventana.app */,
+				6DF85E2E79DF0DA3030F9427 /* Ventana Watch App.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AF7D95F1561D348643C42D12 /* Ventana */ = {
+			isa = PBXGroup;
+			children = (
+				923CA36FFDF3141397E8DDC7 /* Assets.xcassets */,
+				43C977B67E77696B99B2B120 /* CameraRecorder.swift */,
+				255359043750FF6CDE68E573 /* Info.plist */,
+				70B9574F591ABE90AAB5F45C /* InfoPlist.xcstrings */,
+				E534494B43224A2C3B5BB384 /* Localizable.xcstrings */,
+				FC2D7F28F80A2782248163EA /* MasterView.swift */,
+				E5BFFF14318A419A1B78A0D9 /* MatchModel.swift */,
+				01B8B0E6361CDAEC81846BE3 /* PeerLink.swift */,
+				24317487944CF0170F3EBA54 /* PhoneApp.swift */,
+				CF318A568005DB37345CDE76 /* PhoneView.swift */,
+				38942FC484A273E253F556D6 /* ReplayView.swift */,
+				7385BCEDB3A94870161A401D /* RootView.swift */,
+				98671E22C55297E5F07AD25C /* WatchLink.swift */,
+			);
+			path = Ventana;
+			sourceTree = "<group>";
+		};
+		E99D8567C053C919944F3324 /* VentanaWatch */ = {
+			isa = PBXGroup;
+			children = (
+				6DCFED4FF525A6DCAEB94CB1 /* Assets.xcassets */,
+				DAE75DAE6D57EB49DCE5FEAA /* Info.plist */,
+				10234D47FC8326B8DDB03D3D /* InfoPlist.xcstrings */,
+				F2DD5286292BCD3CE886BD27 /* Localizable.xcstrings */,
+				C0C334D5CEB2AD01CC8BC6B8 /* PhoneLink.swift */,
+				F51E52E05382D60F0C86F880 /* ScoreEngine.swift */,
+				ECB0AA0E3D6C578BCB5897EA /* VentanaWatch.entitlements */,
+				BFAA139DF0D67A0F7AF11B71 /* WatchApp.swift */,
+				704044B88E18CE9198617968 /* WatchView.swift */,
+				67E5445AB9E00EC44985E97B /* WorkoutManager.swift */,
+			);
+			path = VentanaWatch;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		689E28097875E89B8DDAEAF5 /* Ventana Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3FF34D00DC86B1B6017EBEEE /* Build configuration list for PBXNativeTarget "Ventana Watch App" */;
+			buildPhases = (
+				2AE4110B61CD8B3B6836A053 /* Sources */,
+				14B8D9373CB04057436EBD5F /* Resources */,
+				6D356B1FF3D6925879EFDB8F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Ventana Watch App";
+			productName = "Ventana Watch App";
+			productReference = 6DF85E2E79DF0DA3030F9427 /* Ventana Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		827F9F4A8765DE2E259099DC /* Ventana */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9371626CBF440A88ECA55D57 /* Build configuration list for PBXNativeTarget "Ventana" */;
+			buildPhases = (
+				BA5A3E09F6618CB517AE227B /* Sources */,
+				E84FE0F926F44DEF9AC3BA21 /* Resources */,
+				4F8D96030FB72D7A2214E7CD /* Frameworks */,
+				269605D45C104F12CBCDC8FB /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2254342BECCEAFBD04538E0A /* PBXTargetDependency */,
+			);
+			name = "Ventana";
+			productName = "Ventana";
+			productReference = FD47BF9E63AE326DF8BA2F99 /* Ventana.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					827F9F4A8765DE2E259099DC = {
+						DevelopmentTeam = YAA68ZX877;
+					};
+					689E28097875E89B8DDAEAF5 = {
+						DevelopmentTeam = YAA68ZX877;
+						SystemCapabilities = {
+							com.apple.HealthKit = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = F0E5A3A488914D1AA34BF23A /* Build configuration list for PBXProject "Ventana" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				nl,
+			);
+			mainGroup = 2B731CEFC6751AAE0EC69B98;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 86024CAD1E83101D97359D73 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				827F9F4A8765DE2E259099DC /* Ventana */,
+				689E28097875E89B8DDAEAF5 /* Ventana Watch App */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		14B8D9373CB04057436EBD5F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BB539C21019378BA4E5C672 /* Assets.xcassets in Resources */,
+				BB2005402751100C7B573311 /* InfoPlist.xcstrings in Resources */,
+				49ECE2916AB45E034A187895 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E84FE0F926F44DEF9AC3BA21 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				05F471AF661440E9596DDB75 /* Assets.xcassets in Resources */,
+				BC396610C69FFB839E376F02 /* InfoPlist.xcstrings in Resources */,
+				925316BDB08398D958A3B035 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2AE4110B61CD8B3B6836A053 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8782D8B13E3102FDBC8E49A9 /* PhoneLink.swift in Sources */,
+				222866636FBC28798D0C3D23 /* ScoreEngine.swift in Sources */,
+				7791252B3C3FB1D8E6A5174E /* WatchApp.swift in Sources */,
+				BD0340DD4608FA47F85B1725 /* WatchView.swift in Sources */,
+				E765F906BF6B1823112A8073 /* WorkoutManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BA5A3E09F6618CB517AE227B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90AC7FAE325CD3CF47D61076 /* CameraRecorder.swift in Sources */,
+				56863A1B7A8D9F1A650A2E3B /* MasterView.swift in Sources */,
+				FB9C4B547EE947D4EC01E90F /* MatchModel.swift in Sources */,
+				2BAE9056B3F84E813DA5A9FC /* PeerLink.swift in Sources */,
+				7E90270ADE7B37991369ABB5 /* PhoneApp.swift in Sources */,
+				E54912DF574814B32994037E /* PhoneView.swift in Sources */,
+				2B5E718E89F853D24F6CBD25 /* ReplayView.swift in Sources */,
+				C5FB9F91A236805AC54DFF85 /* RootView.swift in Sources */,
+				B20A2A97FAEEAF9843A1BF24 /* WatchLink.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2254342BECCEAFBD04538E0A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 689E28097875E89B8DDAEAF5 /* Ventana Watch App */;
+			targetProxy = 431387EB7262E1CFC79B125E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		07E4604AEE648AA9CEA4A124 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		20D73BC924D88DD6FD8ADBF8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "VentanaWatch/VentanaWatch.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = YAA68ZX877;
+				MARKETING_VERSION = 2.0;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "VentanaWatch/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Ventana;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Shows your heart rate while you play";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Saves your padel session as a workout";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = nl.patrickwijninga.Ventana;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = nl.patrickwijninga.Ventana.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		2F34E1D295B16958B4801980 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		58FA4E3717D078258BBF6FB7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = YAA68ZX877;
+				MARKETING_VERSION = 2.0;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Ventana/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Ventana;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Reads your padel bookings to fill in the time, place and players of a match";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Used to film your rallies";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Connects your iPad and iPhones on the court";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Records sound with your clips";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Saves your rally clips to Photos";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = nl.patrickwijninga.Ventana;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5EB5C48E2DC6A14D7E9B5EEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = YAA68ZX877;
+				MARKETING_VERSION = 2.0;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Ventana/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Ventana;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Reads your padel bookings to fill in the time, place and players of a match";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Used to film your rallies";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Connects your iPad and iPhones on the court";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Records sound with your clips";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Saves your rally clips to Photos";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = nl.patrickwijninga.Ventana;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		797DF65EBE11217CED3D513D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "VentanaWatch/VentanaWatch.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = YAA68ZX877;
+				MARKETING_VERSION = 2.0;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "VentanaWatch/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Ventana;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Shows your heart rate while you play";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Saves your padel session as a workout";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = nl.patrickwijninga.Ventana;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = nl.patrickwijninga.Ventana.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3FF34D00DC86B1B6017EBEEE /* Build configuration list for PBXNativeTarget "Ventana Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				797DF65EBE11217CED3D513D /* Debug */,
+				20D73BC924D88DD6FD8ADBF8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9371626CBF440A88ECA55D57 /* Build configuration list for PBXNativeTarget "Ventana" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5EB5C48E2DC6A14D7E9B5EEB /* Debug */,
+				58FA4E3717D078258BBF6FB7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F0E5A3A488914D1AA34BF23A /* Build configuration list for PBXProject "Ventana" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2F34E1D295B16958B4801980 /* Debug */,
+				07E4604AEE648AA9CEA4A124 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}

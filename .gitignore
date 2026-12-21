@@ -1,0 +1,6 @@
+xcuserdata/
+.DS_Store
+_backup/
+_export/
+build/
+*.bak-*

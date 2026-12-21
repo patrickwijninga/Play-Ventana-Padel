@@ -1,0 +1,1788 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ · %lld camera(s)" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · %lld camera('s)"
+          }
+        }
+      }
+    },
+    "%lld" : {
+
+    },
+    "↩︎ Undone" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "↩︎ Teruggezet"
+          }
+        }
+      }
+    },
+    "⏱ Long rally, saving…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⏱ Lange rally, bewaren…"
+          }
+        }
+      }
+    },
+    "● Buffer running" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "● Buffer loopt"
+          }
+        }
+      }
+    },
+    "⚠️ Camera error: %@" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⚠️ Camerafout: %@"
+          }
+        }
+      }
+    },
+    "⚠️ iPhone isn't filming" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⚠️ iPhone filmt niet"
+          }
+        }
+      }
+    },
+    "⚠️ Only %lld GB free: room for about %lld min of the whole match" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⚠️ Nog maar %lld GB vrij: ruimte voor ongeveer %lld min van de hele wedstrijd"
+          }
+        }
+      }
+    },
+    "⚠️ Recording interrupted" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⚠️ Opname onderbroken"
+          }
+        }
+      }
+    },
+    "⚠️ Recording interrupted: %@" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⚠️ Opname onderbroken: %@"
+          }
+        }
+      }
+    },
+    "✅ Long rally saved (%lld s)" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✅ Lange rally bewaard (%lld s)"
+          }
+        }
+      }
+    },
+    "✅ Rally saved (%lld s)" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✅ Rally bewaard (%lld s)"
+          }
+        }
+      }
+    },
+    "✓ Point" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✓ Punt"
+          }
+        }
+      }
+    },
+    "✓ Point · long rally saved" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✓ Punt · lange rally bewaard"
+          }
+        }
+      }
+    },
+    "✓ Point (iPhone isn't filming)" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✓ Punt (iPhone filmt niet)"
+          }
+        }
+      }
+    },
+    "⭐ Saving rally…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⭐ Rally wordt bewaard…"
+          }
+        }
+      }
+    },
+    "⭐ Saving…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⭐ Wordt bewaard…"
+          }
+        }
+      }
+    },
+    "🌡️ Phone getting warm: 20 fps" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🌡️ Telefoon wordt warm: 20 beeldjes/s"
+          }
+        }
+      }
+    },
+    "🌡️ Phone is hot: 15 fps. Move it out of the sun!" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🌡️ Telefoon is heet: 15 beeldjes/s. Uit de zon zetten!"
+          }
+        }
+      }
+    },
+    "🎬 New match · iPhone filming" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🎬 Nieuwe wedstrijd · iPhone filmt"
+          }
+        }
+      }
+    },
+    "📺 VAR loading…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "📺 VAR laden…"
+          }
+        }
+      }
+    },
+    "📺 VAR on the iPad" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "📺 VAR op de iPad"
+          }
+        }
+      }
+    },
+    "📺 VAR on the iPhone" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "📺 VAR op de iPhone"
+          }
+        }
+      }
+    },
+    "📺 VAR sent to iPad" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "📺 VAR naar iPad gestuurd"
+          }
+        }
+      }
+    },
+    "🔥 Phone too hot: camera stopping" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🔥 Telefoon te heet: camera stopt"
+          }
+        }
+      }
+    },
+    "1" : {
+
+    },
+    "1×" : {
+
+    },
+    "½×" : {
+
+    },
+    "¼×" : {
+
+    },
+    "Add" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toevoegen"
+          }
+        }
+      }
+    },
+    "Add players by tapping a spot under Teams." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voeg spelers toe door bij Teams op een plek te tikken."
+          }
+        }
+      }
+    },
+    "Add the booking from your confirmation email to Calendar. Ventana then fills in the place, time and players of the match." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zet de reservering uit je bevestigingsmail in Agenda. Ventana vult dan de plaats, tijd en spelers van de wedstrijd in."
+          }
+        }
+      }
+    },
+    "All players" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle spelers"
+          }
+        }
+      }
+    },
+    "All rallies of this match in one video, also saved to Photos." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle rally's van deze wedstrijd in één video, ook bewaard in Foto's."
+          }
+        }
+      }
+    },
+    "another app on screen" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "andere app op het scherm"
+          }
+        }
+      }
+    },
+    "app not in the foreground" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "app niet op de voorgrond"
+          }
+        }
+      }
+    },
+    "Break points" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Breakpoints"
+          }
+        }
+      }
+    },
+    "Buffer running" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buffer loopt"
+          }
+        }
+      }
+    },
+    "Calendar" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agenda"
+          }
+        }
+      }
+    },
+    "Camera" : {
+
+    },
+    "Camera 1" : {
+
+    },
+    "camera in use by another app" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "camera in gebruik door andere app"
+          }
+        }
+      }
+    },
+    "Camera not available" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Camera niet beschikbaar"
+          }
+        }
+      }
+    },
+    "camera temporarily unavailable" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "camera tijdelijk niet beschikbaar"
+          }
+        }
+      }
+    },
+    "Cameras" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Camera's"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuleer"
+          }
+        }
+      }
+    },
+    "Change role, name or court" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rol, naam of baan wijzigen"
+          }
+        }
+      }
+    },
+    "Chapters copied" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoofdstukken gekopieerd"
+          }
+        }
+      }
+    },
+    "Choose player" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kies speler"
+          }
+        }
+      }
+    },
+    "Choose the teams" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kies de teams"
+          }
+        }
+      }
+    },
+    "Close" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sluiten"
+          }
+        }
+      }
+    },
+    "Connected" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbonden"
+          }
+        }
+      }
+    },
+    "Controls one or two cameras and shows VAR replays from every angle. Best on an iPad." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bedient een of twee camera's en toont VAR-beelden vanuit elke hoek. Het best op een iPad."
+          }
+        }
+      }
+    },
+    "Copy YouTube chapters" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube-hoofdstukken kopiëren"
+          }
+        }
+      }
+    },
+    "Couldn't make the clip" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clip maken mislukt"
+          }
+        }
+      }
+    },
+    "Couldn't start recording" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opname starten mislukt"
+          }
+        }
+      }
+    },
+    "Court code" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Baancode"
+          }
+        }
+      }
+    },
+    "Delete" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwijder"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klaar"
+          }
+        }
+      }
+    },
+    "Duration" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Duur"
+          }
+        }
+      }
+    },
+    "Export" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exporteer"
+          }
+        }
+      }
+    },
+    "Film the whole match" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hele wedstrijd filmen"
+          }
+        }
+      }
+    },
+    "Give every device on the same court the same court code. Devices on other courts won't connect." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geef alle toestellen op dezelfde baan dezelfde baancode. Toestellen op andere banen maken dan geen verbinding."
+          }
+        }
+      }
+    },
+    "Goes through all three pairings, so everyone plays with everyone. Preferred sides are kept where possible." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loopt alle drie de indelingen af, zodat iedereen met iedereen speelt. Voorkeurskanten blijven waar het kan."
+          }
+        }
+      }
+    },
+    "Highlights" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoogtepunten"
+          }
+        }
+      }
+    },
+    "Interrupted" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Onderbroken"
+          }
+        }
+      }
+    },
+    "iPad" : {
+
+    },
+    "Keeps all footage from Start match until the next match, so you can save the whole match with the live score in view (Matches › the match). Uses about 10 GB per hour. Save it before you start a new match." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bewaart alle beelden vanaf Start wedstrijd tot de volgende wedstrijd, zodat je de hele wedstrijd met de live stand in beeld kunt opslaan (Wedstrijden › de wedstrijd). Kost ongeveer 10 GB per uur. Sla hem op voordat je een nieuwe wedstrijd start."
+          }
+        }
+      }
+    },
+    "Leave empty" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leeg laten"
+          }
+        }
+      }
+    },
+    "Left" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Links"
+          }
+        }
+      }
+    },
+    "Left (revés)" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Links (revés)"
+          }
+        }
+      }
+    },
+    "Lighting" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verlichting"
+          }
+        }
+      }
+    },
+    "Long rallies" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lange rally's"
+          }
+        }
+      }
+    },
+    "Long rally" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lange rally"
+          }
+        }
+      }
+    },
+    "Longer than %lld s" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Langer dan %lld s"
+          }
+        }
+      }
+    },
+    "Longest streak" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Langste reeks"
+          }
+        }
+      }
+    },
+    "Looking for cameras… Open Ventana on your iPhones, choose Camera and use the same court code." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Camera's zoeken… Open Ventana op je iPhones, kies Camera en gebruik dezelfde baancode."
+          }
+        }
+      }
+    },
+    "Lost" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verloren"
+          }
+        }
+      }
+    },
+    "Make highlight film" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoogtepuntenfilm maken"
+          }
+        }
+      }
+    },
+    "Master" : {
+
+    },
+    "Match" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wedstrijd"
+          }
+        }
+      }
+    },
+    "Match deleted" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wedstrijd verwijderd"
+          }
+        }
+      }
+    },
+    "Match points" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Matchpoints"
+          }
+        }
+      }
+    },
+    "Matches" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wedstrijden"
+          }
+        }
+      }
+    },
+    "Me" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ik"
+          }
+        }
+      }
+    },
+    "Measured from one point to the next, so the pause between points counts too." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gemeten van punt tot punt, dus de pauze tussen de punten telt mee."
+          }
+        }
+      }
+    },
+    "microphone in use (phone call?)" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "microfoon in gebruik (telefoontje?)"
+          }
+        }
+      }
+    },
+    "Moments" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Momenten"
+          }
+        }
+      }
+    },
+    "More" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meer"
+          }
+        }
+      }
+    },
+    "Name" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naam"
+          }
+        }
+      }
+    },
+    "Name and court code" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naam en baancode"
+          }
+        }
+      }
+    },
+    "Name on the scoreboard" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naam op het scorebord"
+          }
+        }
+      }
+    },
+    "New match" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nieuwe wedstrijd"
+          }
+        }
+      }
+    },
+    "New player" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nieuwe speler"
+          }
+        }
+      }
+    },
+    "Next frame" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volgend beeld"
+          }
+        }
+      }
+    },
+    "Next match" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volgende wedstrijd"
+          }
+        }
+      }
+    },
+    "Next: %@" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volgende: %@"
+          }
+        }
+      }
+    },
+    "No camera access. Turn it on in Settings › Ventana." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen cameratoegang. Zet dit aan via Instellingen › Ventana."
+          }
+        }
+      }
+    },
+    "No footage of that moment in the buffer" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen beelden van dat moment in de buffer"
+          }
+        }
+      }
+    },
+    "No matches yet" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nog geen wedstrijden"
+          }
+        }
+      }
+    },
+    "No players in this booking. Fill in the names under Settings › Players." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen spelers in deze reservering. Vul de namen in bij Instellingen › Spelers."
+          }
+        }
+      }
+    },
+    "No players yet" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nog geen spelers"
+          }
+        }
+      }
+    },
+    "No preference" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen voorkeur"
+          }
+        }
+      }
+    },
+    "No rallies yet" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nog geen rally's"
+          }
+        }
+      }
+    },
+    "No saved rallies in this match." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen bewaarde rally's in deze wedstrijd."
+          }
+        }
+      }
+    },
+    "No score yet" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nog geen score"
+          }
+        }
+      }
+    },
+    "Not connected" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niet verbonden"
+          }
+        }
+      }
+    },
+    "Pause" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pauze"
+          }
+        }
+      }
+    },
+    "phone too hot" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "telefoon te warm"
+          }
+        }
+      }
+    },
+    "Place" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plaats"
+          }
+        }
+      }
+    },
+    "Play" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afspelen"
+          }
+        }
+      }
+    },
+    "Played" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gespeeld"
+          }
+        }
+      }
+    },
+    "Played %lld×" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld× gespeeld"
+          }
+        }
+      }
+    },
+    "Players" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spelers"
+          }
+        }
+      }
+    },
+    "Points won" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punten gewonnen"
+          }
+        }
+      }
+    },
+    "Preferred side" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voorkeurskant"
+          }
+        }
+      }
+    },
+    "Prevent LED flicker" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ledflikkering voorkomen"
+          }
+        }
+      }
+    },
+    "Previous frame" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorig beeld"
+          }
+        }
+      }
+    },
+    "Put this device on the glass. It films and saves your rallies." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zet dit toestel op het glas. Het filmt en bewaart je rally's."
+          }
+        }
+      }
+    },
+    "Rallies" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rally's"
+          }
+        }
+      }
+    },
+    "Rallies and VAR replays from every camera appear here." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rally's en VAR-beelden van alle camera's verschijnen hier."
+          }
+        }
+      }
+    },
+    "Rally" : {
+
+    },
+    "Read padel bookings from Calendar" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Padelreserveringen uit Agenda lezen"
+          }
+        }
+      }
+    },
+    "Recording error: %@" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opnamefout: %@"
+          }
+        }
+      }
+    },
+    "Right" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechts"
+          }
+        }
+      }
+    },
+    "Right (drive)" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechts (drive)"
+          }
+        }
+      }
+    },
+    "Role" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rol"
+          }
+        }
+      }
+    },
+    "Save long rallies automatically" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lange rally's vanzelf bewaren"
+          }
+        }
+      }
+    },
+    "Save rally" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bewaar rally"
+          }
+        }
+      }
+    },
+    "Save to Photos" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bewaar in Foto's"
+          }
+        }
+      }
+    },
+    "Save whole match" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hele wedstrijd opslaan"
+          }
+        }
+      }
+    },
+    "Score" : {
+
+    },
+    "Scoreboard: %@" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scorebord: %@"
+          }
+        }
+      }
+    },
+    "Set points" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setpoints"
+          }
+        }
+      }
+    },
+    "Sets won" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sets gewonnen"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instellingen"
+          }
+        }
+      }
+    },
+    "Share highlight film" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoogtepuntenfilm delen"
+          }
+        }
+      }
+    },
+    "Share whole match" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hele wedstrijd delen"
+          }
+        }
+      }
+    },
+    "Short is best, like on TV. Leave empty to use the surname." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kort werkt het best, zoals op tv. Leeg = achternaam."
+          }
+        }
+      }
+    },
+    "Shown on the Watch and on the scoreboard in your clips. Leave empty for \"Us\" and \"Them\"." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zichtbaar op de Watch en op het scorebord in je clips. Laat leeg voor \"Wij\" en \"Zij\"."
+          }
+        }
+      }
+    },
+    "Speed" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snelheid"
+          }
+        }
+      }
+    },
+    "STAR POINT" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "STAR POINT"
+          }
+        }
+      }
+    },
+    "Start" : {
+
+    },
+    "Start all" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alles starten"
+          }
+        }
+      }
+    },
+    "Start recording first" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start eerst de opname"
+          }
+        }
+      }
+    },
+    "Statistics" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Statistieken"
+          }
+        }
+      }
+    },
+    "Stop" : {
+
+    },
+    "Stop all" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alles stoppen"
+          }
+        }
+      }
+    },
+    "Stopped" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestopt"
+          }
+        }
+      }
+    },
+    "Suggestions" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suggesties"
+          }
+        }
+      }
+    },
+    "Swap left and right" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Links en rechts wisselen"
+          }
+        }
+      }
+    },
+    "Swap partners" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Partners wisselen"
+          }
+        }
+      }
+    },
+    "Tap ⭐ on your Watch after a great rally." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tik op ⭐ op je Watch na een mooie rally."
+          }
+        }
+      }
+    },
+    "Tap Start match on your Watch and keep score." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tik op je Watch op Start wedstrijd en houd de stand bij."
+          }
+        }
+      }
+    },
+    "Tap to open" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tik om te openen"
+          }
+        }
+      }
+    },
+    "Teams" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teams"
+          }
+        }
+      }
+    },
+    "Teams and players" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teams en spelers"
+          }
+        }
+      }
+    },
+    "The whole match with the score in view, also saved to Photos. Saving takes a few minutes; keep Ventana open. Paste the chapters into the YouTube description." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De hele wedstrijd met de stand in beeld, ook in Foto's. Opslaan duurt een paar minuten; houd Ventana open. Plak de hoofdstukken in de beschrijving op YouTube."
+          }
+        }
+      }
+    },
+    "Them" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zij"
+          }
+        }
+      }
+    },
+    "Them · left" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zij · links"
+          }
+        }
+      }
+    },
+    "Them · right" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zij · rechts"
+          }
+        }
+      }
+    },
+    "Them (opponents)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zij (tegenstanders)"
+          }
+        }
+      }
+    },
+    "This is me" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dit ben ik"
+          }
+        }
+      }
+    },
+    "TIEBREAK" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TIEBREAK"
+          }
+        }
+      }
+    },
+    "Time" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tijd"
+          }
+        }
+      }
+    },
+    "Time per point (avg.)" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tijd per punt (gem.)"
+          }
+        }
+      }
+    },
+    "Time per point (longest)" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tijd per punt (langst)"
+          }
+        }
+      }
+    },
+    "Turn on if the lights flicker in your videos. Fixes the shutter at 1/100 s, so the ball is a little less sharp." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zet aan als de lampen knipperen in je video's. De sluitertijd gaat vast op 1/100 s, daardoor is de bal iets minder scherp."
+          }
+        }
+      }
+    },
+    "unknown" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "onbekend"
+          }
+        }
+      }
+    },
+    "Us" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wij"
+          }
+        }
+      }
+    },
+    "Us · left" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wij · links"
+          }
+        }
+      }
+    },
+    "Us · right" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wij · rechts"
+          }
+        }
+      }
+    },
+    "Us (your team)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wij (jouw team)"
+          }
+        }
+      }
+    },
+    "Use" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gebruik"
+          }
+        }
+      }
+    },
+    "Used when swapping partners." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wordt gebruikt bij partners wisselen."
+          }
+        }
+      }
+    },
+    "VAR" : {
+
+    },
+    "VAR loading…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VAR laden…"
+          }
+        }
+      }
+    },
+    "Ventana" : {
+
+    },
+    "Ventana Master" : {
+
+    },
+    "Version" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versie"
+          }
+        }
+      }
+    },
+    "Watch highlight film" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoogtepuntenfilm bekijken"
+          }
+        }
+      }
+    },
+    "Watch whole match" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hele wedstrijd bekijken"
+          }
+        }
+      }
+    },
+    "What does this device do?" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wat doet dit toestel?"
+          }
+        }
+      }
+    },
+    "Who plays left and right, and swapping partners after a match. Shown on the Watch and on the scoreboard." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie links en rechts staat, en partners wisselen na een wedstrijd. Zichtbaar op de Watch en op het scorebord."
+          }
+        }
+      }
+    },
+    "Who plays with whom?" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie speelt met wie?"
+          }
+        }
+      }
+    },
+    "Whole match" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hele wedstrijd"
+          }
+        }
+      }
+    },
+    "Won" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gewonnen"
+          }
+        }
+      }
+    },
+    "Won–lost" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Winst–verlies"
+          }
+        }
+      }
+    },
+    "You stay in your own team when swapping partners." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je blijft in je eigen team bij partners wisselen."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
