@@ -1,0 +1,37 @@
+Xcode 26.3
+Build version 17C529
+== tests Watch
+ok   forehand
+ok   backhand
+ok   linkshandig draait om
+ok   forehand volley
+ok   smash
+ok   bandeja
+ok   Watch andersom om de pols
+ok   lopen telt niet
+ok   zachte blokvolley met schok
+ok   zelfde zwaai zonder schok telt niet
+ok   tijdstip klopt
+ok   twee slagen achter elkaar
+Alles goed
+== tests iPhone
+ok   hoek (0.0, 0.0)
+ok   hoek (10.0, 0.0)
+ok   hoek (10.0, 10.0)
+ok   hoek (0.0, 10.0)
+ok   midden
+ok   vier punten op een lijn
+ok   leert nog niets
+ok   lage bandeja geleerd
+ok   onbekend type blijft staan
+ok   hooguit 60 voorbeelden
+ok   tellen
+ok   vermoeidheid
+ok   geen positie zonder analyse
+ok   opslaan en lezen
+Alles goed
+== build
+exit 0
+** BUILD SUCCEEDED **
+2026-12-22 10:57:47.353 appintentsmetadataprocessor[2484:10494] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+2026-12-22 10:58:13.969 appintentsmetadataprocessor[2861:11567] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
