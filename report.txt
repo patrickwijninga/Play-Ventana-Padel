@@ -1,0 +1,59 @@
+Xcode 26.6
+Build version 17F113
+== tests Watch
+ok   forehand
+ok   backhand
+ok   linkshandig draait om
+ok   forehand volley
+ok   smash
+ok   bandeja
+ok   Watch andersom om de pols
+ok   lopen telt niet
+ok   zachte blokvolley met schok
+ok   zelfde zwaai zonder schok telt niet
+ok   tijdstip klopt
+ok   twee slagen achter elkaar
+Alles goed
+== tests iPhone
+ok   hoek (0.0, 0.0)
+ok   hoek (10.0, 0.0)
+ok   hoek (10.0, 10.0)
+ok   hoek (0.0, 10.0)
+ok   midden
+ok   vier punten op een lijn
+ok   leert nog niets
+ok   lage bandeja geleerd
+ok   onbekend type blijft staan
+ok   hooguit 60 voorbeelden
+ok   tellen
+ok   vermoeidheid
+ok   geen positie zonder analyse
+ok   opslaan en lezen
+Alles goed
+== build
+exit 0
+** BUILD SUCCEEDED **
+2026-12-22 10:59:40.847 appintentsmetadataprocessor[2060:9681] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+2026-12-22 10:59:55.009 appintentsmetadataprocessor[2304:10403] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+== schermen
+** BUILD SUCCEEDED **
+nl.patrickwijninga.Ventana: 13827
+nl.patrickwijninga.Ventana: 14786
+nl.patrickwijninga.Ventana: 14835
+nl.patrickwijninga.Ventana: 15477
+nl.patrickwijninga.Ventana: 15887
+nl.patrickwijninga.Ventana: 16297
+nl.patrickwijninga.Ventana: 17219
+nl.patrickwijninga.Ventana: 17262
+nl.patrickwijninga.Ventana.watchkitapp: 18876
+nl.patrickwijninga.Ventana.watchkitapp: 19338
+detail.jpg
+features.jpg
+home.jpg
+phone.jpg
+settings.jpg
+setup.jpg
+stroke.jpg
+strokes.jpg
+watch0.jpg
+watch1.jpg
