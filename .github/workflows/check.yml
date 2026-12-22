@@ -5,7 +5,11 @@ on:
     branches: [training]
 jobs:
   check:
-    runs-on: macos-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-26, macos-15]
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 40
     permissions:
       contents: write
@@ -28,4 +32,4 @@ jobs:
           cat report.txt
           git config user.name ci && git config user.email ci@localhost
           git checkout --orphan ci-report && git rm -rfq --cached . && git add -f report.txt
-          git commit -qm "rapport $GITHUB_SHA" && git push -f origin ci-report
+          git commit -qm "rapport $GITHUB_SHA" && git push -f origin ci-report:ci-${{ matrix.os }}
