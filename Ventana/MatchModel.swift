@@ -47,6 +47,7 @@ final class MatchModel: ObservableObject {
     let link = WatchLink()
     let peers = PeerLink(role: .camera)
     let bookings = BookingFinder()
+    let training: TrainingModel
 
     @Published var clips: [URL] = []
     @Published var status = ""
@@ -91,6 +92,8 @@ final class MatchModel: ObservableObject {
     }()
 
     init() {
+        TrainingSettings.register()
+        training = TrainingModel(recorder: recorder, link: link)
         let files = (try? FileManager.default.contentsOfDirectory(at: CameraRecorder.clipsDir,
                                                                   includingPropertiesForKeys: nil)) ?? []
         clips = files.filter { $0.pathExtension == "mp4" }.sorted { $0.lastPathComponent < $1.lastPathComponent }
@@ -105,6 +108,12 @@ final class MatchModel: ObservableObject {
                                   id: eventID, score: self.link.score,
                                   team: event.team, server: event.server, pre: event.pre, board: event.board))
             return reply
+        }
+
+        link.onTraining = { [weak self] msg, type, time in
+            guard let self else { return "?" }
+            if type == "trainstart" { self.bookings.refresh() }
+            return self.training.receive(msg, type: type, time: time, place: self.bookings.booking?.place)
         }
 
         // Van de master: opdrachten, of Watch-gebeurtenissen van de andere camera.
@@ -129,11 +138,14 @@ final class MatchModel: ObservableObject {
 
     func shutdown() {
         statusTimer?.invalidate()
+        training.stop()
         recorder.shutdown()
         peers.stop()
     }
 
     func toggleRecording() {
+        // Tijdens een training is stoppen met filmen hetzelfde als de training stoppen.
+        if training.isActive, recorder.isRecording { training.stop(); return }
         recorder.isRecording ? recorder.stop() : recorder.start()
     }
 
@@ -247,7 +259,9 @@ final class MatchModel: ObservableObject {
         PlayerStore.shared.recordMatch(at: time)
 
         // Hele wedstrijd: alles vanaf nu bewaren. Beelden van de vorige wedstrijd gaan dan weg.
-        if fullMatch {
+        if training.isActive {
+            // Een oefenwedstrijd tijdens de training: de training bewaart de beelden al.
+        } else if fullMatch {
             recorder.keepFootage(from: time.addingTimeInterval(-5))
             if let free = CameraRecorder.freeSpaceGB(), free < 12 {
                 let minutes = Int(free / 10 * 60)

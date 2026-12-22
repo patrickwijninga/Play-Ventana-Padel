@@ -9,7 +9,7 @@ struct PhoneView: View {
         ZStack {
             Color.black.ignoresSafeArea()
             CameraPreview(recorder: model.recorder).ignoresSafeArea()
-            Overlay(model: model, recorder: model.recorder, link: model.link, bookings: model.bookings)
+            Overlay(model: model, recorder: model.recorder, link: model.link, bookings: model.bookings, training: model.training)
         }
         .task { await model.recorder.setup() }
         .onAppear { UIApplication.shared.isIdleTimerDisabled = true }   // scherm blijft aan
@@ -29,7 +29,12 @@ private struct Overlay: View {
     @ObservedObject var recorder: CameraRecorder
     @ObservedObject var link: WatchLink
     @ObservedObject var bookings: BookingFinder
+    @ObservedObject var training: TrainingModel
     @State private var showClips = false
+    @State private var showTraining = false
+    @AppStorage("training.on") private var trainingOn = true
+    @AppStorage("feature.var") private var varOn = true
+    @AppStorage("feature.dim") private var dimOn = true
     @State private var showBooking = false
     @AppStorage("ventana.calendar") private var useCalendar = false
     @State private var showMatches = false
@@ -66,13 +71,15 @@ private struct Overlay: View {
                 try? await Task.sleep(for: .seconds(60))
             }
         }
-        .sheet(isPresented: $showSettings) { DeviceSettingsView() }
+        // Bij het sluiten de instellingen naar de Watch sturen.
+        .sheet(isPresented: $showSettings, onDismiss: { model.sendNames() }) { DeviceSettingsView() }
+        .sheet(isPresented: $showTraining, onDismiss: { model.sendNames() }) { TrainingHomeView(training: training) }
         .onAppear { model.sendNames() }
         .onChange(of: usName) { _, _ in model.sendNames() }
         .onChange(of: themName) { _, _ in model.sendNames() }
         .onChange(of: antiFlicker) { _, _ in recorder.refreshExposure() }
         .onReceive(Timer.publish(every: 5, on: .main, in: .common).autoconnect()) { _ in
-            if recorder.isRecording, !dimmed, !showClips, !showMatches, !showSettings, !showBooking, Date().timeIntervalSince(lastTouch) > dimAfter {
+            if dimOn, recorder.isRecording, !dimmed, !showTraining, !showClips, !showMatches, !showSettings, !showBooking, Date().timeIntervalSince(lastTouch) > dimAfter {
                 setDimmed(true)
             }
         }
@@ -89,7 +96,11 @@ private struct Overlay: View {
             VStack(spacing: 6) {
                 Text(recorder.interrupted ? "⚠️ Recording interrupted" : "● Buffer running")
                     .foregroundStyle(recorder.interrupted ? .orange : .red)
-                Text(link.score).monospacedDigit()
+                if let active = training.active {
+                    Text("Training · \(active.strokes.count) strokes")
+                } else {
+                    Text(link.score).monospacedDigit()
+                }
                 if !model.status.isEmpty { Text(model.status) }
                 if !recorder.message.isEmpty { Text(recorder.message).foregroundStyle(.yellow) }
                 Text("Tap to open").font(.caption2).padding(.top, 8)
@@ -123,6 +134,7 @@ private struct Overlay: View {
             topBar
             Spacer()
             toasts
+            if let active = training.active { trainingCard(active) }
             if let booking = bookings.booking {
                 bookingCard(booking)
             }
@@ -202,6 +214,23 @@ private struct Overlay: View {
         }
     }
 
+    /// Er loopt een training: tijd en slagen. Tik voor meer.
+    private func trainingCard(_ active: TrainingSession) -> some View {
+        Button { showTraining = true } label: {
+            HStack(spacing: 10) {
+                Image(systemName: "figure.tennis").foregroundStyle(Color.ventanaGold)
+                Text(active.start, style: .timer).monospacedDigit()
+                Text("\(active.strokes.count) strokes")
+                if let hr = active.heart.last { Label("\(Int(hr.bpm))", systemImage: "heart.fill").foregroundStyle(.red) }
+            }
+            .font(.system(size: 14, weight: .semibold, design: .rounded))
+            .padding(.horizontal, 16).padding(.vertical, 9)
+            .background(.ultraThinMaterial, in: Capsule())
+            .overlay(Capsule().strokeBorder(.white.opacity(0.08)))
+        }
+        .buttonStyle(.plain)
+    }
+
     /// Afspraak uit de agenda: waar, hoe laat en met wie. Tik om de teams te kiezen.
     private func bookingCard(_ booking: Booking) -> some View {
         Button { showBooking = true } label: {
@@ -238,14 +267,20 @@ private struct Overlay: View {
     // Alleen iconen, zodat het in staand en liggend beeld past.
     private var dock: some View {
         HStack(alignment: .center, spacing: 0) {
-            DockIcon(systemName: "film.stack", badge: model.clips.isEmpty ? nil : "\(model.clips.count)") {
-                showClips = true
+            VStack(spacing: 8) {
+                DockIcon(systemName: "film.stack", badge: model.clips.isEmpty ? nil : "\(model.clips.count)", small: trainingOn) {
+                    showClips = true
+                }
+                .accessibilityLabel(Text("Rallies"))
+                if trainingOn {
+                    DockIcon(systemName: "figure.tennis", small: true) { showTraining = true }
+                        .accessibilityLabel(Text("Training"))
+                }
             }
-            .accessibilityLabel(Text("Rallies"))
             Spacer(minLength: 8)
 
             HStack(spacing: 18) {
-                Button { model.trigger("var") } label: {
+                if varOn { Button { model.trigger("var") } label: {
                     Text(verbatim: "VAR")
                         .font(.system(size: 15, weight: .heavy, design: .rounded))
                         .foregroundStyle(.white)
@@ -254,6 +289,7 @@ private struct Overlay: View {
                 }
                 .disabled(!recorder.isRecording)
                 .opacity(recorder.isRecording ? 1 : 0.4)
+                }
 
                 RecordButton(recording: recorder.isRecording) { model.toggleRecording() }
 

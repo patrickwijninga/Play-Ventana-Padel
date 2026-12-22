@@ -67,6 +67,8 @@ final class WatchLink: NSObject, ObservableObject, WCSessionDelegate {
 
     /// Gebeurtenis -> statustekst die terug naar de Watch gaat
     var onEvent: (@MainActor (WatchEvent) -> String)?
+    /// Berichten voor de training (type begint met "train"): bericht, type en tijd.
+    var onTraining: (@MainActor ([String: Any], String, Date) -> String)?
 
     // Al verwerkte bericht-id's (alleen op de main thread), met het antwoord dat we toen gaven.
     private var seen: [String: String] = [:]
@@ -92,10 +94,15 @@ final class WatchLink: NSObject, ObservableObject, WCSessionDelegate {
         if let parsed { board = parsed }
         guard let type = msg["type"] as? String else { return "?" }
         let time = (msg["t"] as? Double).map { Date(timeIntervalSince1970: $0) } ?? Date()
-        let event = WatchEvent(type: type, time: time, id: id,
-                               team: msg["team"] as? Int, server: msg["server"] as? Int,
-                               pre: PointOutlook(msg["pre"]), board: parsed)
-        let reply = onEvent?(event) ?? "✓"
+        let reply: String
+        if type.hasPrefix("train") {
+            reply = onTraining?(msg, type, time) ?? "✓"
+        } else {
+            let event = WatchEvent(type: type, time: time, id: id,
+                                   team: msg["team"] as? Int, server: msg["server"] as? Int,
+                                   pre: PointOutlook(msg["pre"]), board: parsed)
+            reply = onEvent?(event) ?? "✓"
+        }
 
         if let id {
             seen[id] = reply
@@ -126,7 +133,15 @@ final class WatchLink: NSObject, ObservableObject, WCSessionDelegate {
     func sendNames(_ names: [String]) {
         let session = WCSession.default
         guard session.activationState == .activated, session.isPaired, session.isWatchAppInstalled else { return }
-        try? session.updateApplicationContext(["names": names])
+        try? session.updateApplicationContext(["names": names, "training": TrainingSettings.watchConfig])
+    }
+
+    /// Training op de Watch starten of stoppen. Geeft false als de Watch-app nu niet bereikbaar is.
+    func sendTraining(start: Bool) -> Bool {
+        let session = WCSession.default
+        guard session.activationState == .activated, session.isReachable else { return false }
+        session.sendMessage(["trainingCommand": start ? "start" : "stop"], replyHandler: nil, errorHandler: nil)
+        return true
     }
 
     func session(_ session: WCSession, didReceiveMessage message: [String: Any],

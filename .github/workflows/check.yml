@@ -1,0 +1,31 @@
+# Compileert de app en test het rekenwerk. Zonder ondertekenen, dus zonder sleutels.
+name: Controle
+on:
+  push:
+    branches: [training]
+jobs:
+  check:
+    runs-on: macos-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          XCODE=$(ls -d /Applications/Xcode*.app | grep -v -i beta | sort -V | tail -1)
+          sudo xcode-select -s "$XCODE/Contents/Developer"
+          {
+            xcodebuild -version
+            echo "== tests Watch"; swiftc Tests/main.swift VentanaWatch/StrokeCore.swift -o /tmp/t1 && /tmp/t1
+            echo "== tests iPhone"; swiftc -parse-as-library Tests/phone.swift Ventana/TrainingData.swift -o /tmp/t2 && /tmp/t2
+            echo "== build"
+            xcodebuild build -project Ventana.xcodeproj -scheme Ventana -configuration Debug \
+              -destination 'generic/platform=iOS' -derivedDataPath /tmp/dd CODE_SIGNING_ALLOWED=NO > /tmp/build.log 2>&1
+            echo "exit $?"
+            grep -E "error:|warning:|BUILD (SUCCEEDED|FAILED)" /tmp/build.log | sort -u | sed "s#$PWD/##" | head -80
+            grep -E "error:|BUILD" /tmp/build.log | head -1 >/dev/null || tail -30 /tmp/build.log
+          } > report.txt 2>&1 || true
+          cat report.txt
+          git config user.name ci && git config user.email ci@localhost
+          git checkout --orphan ci-report && git rm -rfq --cached . && git add -f report.txt
+          git commit -qm "rapport $GITHUB_SHA" && git push -f origin ci-report

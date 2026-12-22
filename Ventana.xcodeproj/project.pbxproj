@@ -28,6 +28,14 @@
 		E54912DF574814B32994037E /* PhoneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF318A568005DB37345CDE76 /* PhoneView.swift */; };
 		E765F906BF6B1823112A8073 /* WorkoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67E5445AB9E00EC44985E97B /* WorkoutManager.swift */; };
 		FB9C4B547EE947D4EC01E90F /* MatchModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5BFFF14318A419A1B78A0D9 /* MatchModel.swift */; };
+		977E9E2DB931474197673AD2 /* TrainingData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 357371ECB65AB918344A047F /* TrainingData.swift */; };
+		75B28B57DEFC39213DC90C54 /* TrainingModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F63CD9DC7E48E7C37F72A5A /* TrainingModel.swift */; };
+		258697C8E9988C9171BDAC7A /* TrainingAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93D46879E9900F63B16CFC4D /* TrainingAnalyzer.swift */; };
+		D66E291C4E97F22BCF31E59F /* TrainingCoach.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66CF9336ACC600FACC7A88E1 /* TrainingCoach.swift */; };
+		E462831648F3EF62A90FC9DB /* TrainingViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15277F8A86831472DF18981C /* TrainingViews.swift */; };
+		C85A619564F7A3D06D1F638C /* StrokeCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 003AFF8C99C8C654465BC39C /* StrokeCore.swift */; };
+		DC0A1A4C31FF7EB224913BD5 /* TrainingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B25FCC50524F823050AEA391 /* TrainingManager.swift */; };
+		3E586AA08FA510C5DDB03FB4 /* TrainingWatchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97480236870446F221202248 /* TrainingWatchView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -80,6 +88,14 @@
 		F51E52E05382D60F0C86F880 /* ScoreEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreEngine.swift; sourceTree = "<group>"; };
 		FC2D7F28F80A2782248163EA /* MasterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MasterView.swift; sourceTree = "<group>"; };
 		FD47BF9E63AE326DF8BA2F99 /* Ventana.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Ventana.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		357371ECB65AB918344A047F /* TrainingData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingData.swift; sourceTree = "<group>"; };
+		2F63CD9DC7E48E7C37F72A5A /* TrainingModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingModel.swift; sourceTree = "<group>"; };
+		93D46879E9900F63B16CFC4D /* TrainingAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingAnalyzer.swift; sourceTree = "<group>"; };
+		66CF9336ACC600FACC7A88E1 /* TrainingCoach.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingCoach.swift; sourceTree = "<group>"; };
+		15277F8A86831472DF18981C /* TrainingViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingViews.swift; sourceTree = "<group>"; };
+		003AFF8C99C8C654465BC39C /* StrokeCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrokeCore.swift; sourceTree = "<group>"; };
+		B25FCC50524F823050AEA391 /* TrainingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingManager.swift; sourceTree = "<group>"; };
+		97480236870446F221202248 /* TrainingWatchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingWatchView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -133,6 +149,11 @@
 				CF318A568005DB37345CDE76 /* PhoneView.swift */,
 				38942FC484A273E253F556D6 /* ReplayView.swift */,
 				7385BCEDB3A94870161A401D /* RootView.swift */,
+				15277F8A86831472DF18981C /* TrainingViews.swift */,
+				66CF9336ACC600FACC7A88E1 /* TrainingCoach.swift */,
+				93D46879E9900F63B16CFC4D /* TrainingAnalyzer.swift */,
+				2F63CD9DC7E48E7C37F72A5A /* TrainingModel.swift */,
+				357371ECB65AB918344A047F /* TrainingData.swift */,
 				98671E22C55297E5F07AD25C /* WatchLink.swift */,
 			);
 			path = Ventana;
@@ -147,6 +168,9 @@
 				F2DD5286292BCD3CE886BD27 /* Localizable.xcstrings */,
 				C0C334D5CEB2AD01CC8BC6B8 /* PhoneLink.swift */,
 				F51E52E05382D60F0C86F880 /* ScoreEngine.swift */,
+				97480236870446F221202248 /* TrainingWatchView.swift */,
+				B25FCC50524F823050AEA391 /* TrainingManager.swift */,
+				003AFF8C99C8C654465BC39C /* StrokeCore.swift */,
 				ECB0AA0E3D6C578BCB5897EA /* VentanaWatch.entitlements */,
 				BFAA139DF0D67A0F7AF11B71 /* WatchApp.swift */,
 				704044B88E18CE9198617968 /* WatchView.swift */,
@@ -267,6 +291,9 @@
 			files = (
 				8782D8B13E3102FDBC8E49A9 /* PhoneLink.swift in Sources */,
 				222866636FBC28798D0C3D23 /* ScoreEngine.swift in Sources */,
+				3E586AA08FA510C5DDB03FB4 /* TrainingWatchView.swift in Sources */,
+				DC0A1A4C31FF7EB224913BD5 /* TrainingManager.swift in Sources */,
+				C85A619564F7A3D06D1F638C /* StrokeCore.swift in Sources */,
 				7791252B3C3FB1D8E6A5174E /* WatchApp.swift in Sources */,
 				BD0340DD4608FA47F85B1725 /* WatchView.swift in Sources */,
 				E765F906BF6B1823112A8073 /* WorkoutManager.swift in Sources */,
@@ -285,6 +312,11 @@
 				E54912DF574814B32994037E /* PhoneView.swift in Sources */,
 				2B5E718E89F853D24F6CBD25 /* ReplayView.swift in Sources */,
 				C5FB9F91A236805AC54DFF85 /* RootView.swift in Sources */,
+				E462831648F3EF62A90FC9DB /* TrainingViews.swift in Sources */,
+				D66E291C4E97F22BCF31E59F /* TrainingCoach.swift in Sources */,
+				258697C8E9988C9171BDAC7A /* TrainingAnalyzer.swift in Sources */,
+				75B28B57DEFC39213DC90C54 /* TrainingModel.swift in Sources */,
+				977E9E2DB931474197673AD2 /* TrainingData.swift in Sources */,
 				B20A2A97FAEEAF9843A1BF24 /* WatchLink.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -358,14 +390,15 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = "VentanaWatch/VentanaWatch.entitlements";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 5;
+				CURRENT_PROJECT_VERSION = 6;
 				DEVELOPMENT_TEAM = YAA68ZX877;
-				MARKETING_VERSION = 2.0;
+				MARKETING_VERSION = 2.1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "VentanaWatch/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = Ventana;
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "Shows your heart rate while you play";
+				INFOPLIST_KEY_NSMotionUsageDescription = "Recognises your padel strokes during a training";
 				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Saves your padel session as a workout";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = nl.patrickwijninga.Ventana;
@@ -442,9 +475,9 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 5;
+				CURRENT_PROJECT_VERSION = 6;
 				DEVELOPMENT_TEAM = YAA68ZX877;
-				MARKETING_VERSION = 2.0;
+				MARKETING_VERSION = 2.1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Ventana/Info.plist";
@@ -476,9 +509,9 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 5;
+				CURRENT_PROJECT_VERSION = 6;
 				DEVELOPMENT_TEAM = YAA68ZX877;
-				MARKETING_VERSION = 2.0;
+				MARKETING_VERSION = 2.1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Ventana/Info.plist";
@@ -511,14 +544,15 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = "VentanaWatch/VentanaWatch.entitlements";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 5;
+				CURRENT_PROJECT_VERSION = 6;
 				DEVELOPMENT_TEAM = YAA68ZX877;
-				MARKETING_VERSION = 2.0;
+				MARKETING_VERSION = 2.1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "VentanaWatch/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = Ventana;
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "Shows your heart rate while you play";
+				INFOPLIST_KEY_NSMotionUsageDescription = "Recognises your padel strokes during a training";
 				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Saves your padel session as a workout";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = nl.patrickwijninga.Ventana;

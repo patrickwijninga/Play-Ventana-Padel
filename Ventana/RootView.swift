@@ -107,6 +107,12 @@ struct DeviceSettingsView: View {
                 }
 
                 Section {
+                    NavigationLink { FeaturesView() } label: {
+                        Label("Functions on or off", systemImage: "switch.2")
+                    }
+                }
+
+                Section {
                     Toggle("Film the whole match", isOn: $fullMatch)
                 } header: {
                     Text("Whole match")

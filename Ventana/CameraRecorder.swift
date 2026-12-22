@@ -147,6 +147,8 @@ final class CameraRecorder: NSObject, ObservableObject,
 
     /// Beeldsnelheid als het toestel niet warm is.
     private var targetFPS: Double = 30
+    /// Staat de camera in het 60 fps-formaat? Dan kan hij wisselen tussen 30 en 60.
+    private var sportsFormat = false
 
     /// Sportinstelling: 1080p op 60 fps en een korte sluitertijd (max 1/250 s),
     /// zodat bal en rackets scherp blijven. In weinig licht wordt het beeld wat korreliger,
@@ -171,6 +173,7 @@ final class CameraRecorder: NSObject, ObservableObject,
             cam.activeVideoMinFrameDuration = frame
             cam.activeVideoMaxFrameDuration = frame
             targetFPS = 60
+            sportsFormat = true
             applyShutterLimit(cam)
             cam.unlockForConfiguration()
         } catch {}
@@ -678,6 +681,72 @@ final class CameraRecorder: NSObject, ObservableObject,
         return (out, true)
     }
 
+    // MARK: - Training
+
+    /// Eén bestand maken van aaneengesloten stukjes vanaf `from`. Zonder opnieuw te comprimeren, dus snel en koel.
+    /// Stopt bij een gat in de opname, zodat de tijd in het bestand altijd klopt met de klok.
+    /// Geeft nil als er niets (meer) is; `next` is het punt waar het volgende bestand begint.
+    func exportPart(from: Date, to: Date?, output: URL) async throws -> (start: Date, duration: Double, next: Date)? {
+        let all: [Segment] = queue.sync { segments }
+        let list = all.filter { $0.end > from.addingTimeInterval(0.05) && $0.start < (to ?? .distantFuture) }
+            .sorted { $0.start < $1.start }
+        guard let first = list.first else { return nil }
+        var run = [first]
+        for seg in list.dropFirst() {
+            guard let last = run.last, seg.start.timeIntervalSince(last.end) < 0.3 else { break }
+            run.append(seg)
+        }
+
+        let comp = AVMutableComposition()
+        guard let vTrack = comp.addMutableTrack(withMediaType: .video, preferredTrackID: kCMPersistentTrackID_Invalid) else {
+            throw ClipError.failed
+        }
+        let aTrack = comp.addMutableTrack(withMediaType: .audio, preferredTrackID: kCMPersistentTrackID_Invalid)
+        var cursor = CMTime.zero
+        var transform: CGAffineTransform?
+        for seg in run {
+            let asset = AVURLAsset(url: seg.url)
+            let range = CMTimeRange(start: .zero, duration: try await asset.load(.duration))
+            guard range.duration.seconds > 0.05,
+                  let v = try await asset.loadTracks(withMediaType: .video).first else { continue }
+            try vTrack.insertTimeRange(range, of: v, at: cursor)
+            if transform == nil { transform = try await v.load(.preferredTransform) }
+            if let aTrack, let a = try await asset.loadTracks(withMediaType: .audio).first {
+                try? aTrack.insertTimeRange(range, of: a, at: cursor)
+            }
+            cursor = CMTimeAdd(cursor, range.duration)
+        }
+        guard cursor.seconds > 0.1, let last = run.last else { throw ClipError.failed }
+        vTrack.preferredTransform = transform ?? .identity
+        try await Self.export(comp, preset: AVAssetExportPresetPassthrough, to: output)
+        return (first.start, cursor.seconds, last.end)
+    }
+
+    /// Schrijft een samenstelling naar een mp4-bestand. Een bestaand bestand wordt vervangen.
+    static func export(_ asset: AVAsset, preset: String, to out: URL) async throws {
+        try? FileManager.default.removeItem(at: out)
+        guard let export = AVAssetExportSession(asset: asset, presetName: preset) else { throw ClipError.failed }
+        if #available(iOS 18.0, *) {
+            try await export.export(to: out, as: .mp4)
+        } else {
+            export.outputURL = out
+            export.outputFileType = .mp4
+            await withCheckedContinuation { (c: CheckedContinuation<Void, Never>) in
+                export.exportAsynchronously { c.resume() }
+            }
+            guard export.status == .completed else { throw export.error ?? ClipError.failed }
+        }
+    }
+
+    /// Zuinig filmen met 30 beeldjes per seconde: minder warmte, accu en opslag bij een lange training.
+    func setPowerSaver(_ on: Bool) {
+        queue.async {
+            guard let device = self.device, self.sportsFormat else { return }
+            self.targetFPS = on ? 30 : 60
+            self.adjustFrameRate(for: device.systemPressureState.level)
+        }
+    }
+
     private func post(_ text: String) {
         DispatchQueue.main.async { self.message = text }
     }
@@ -799,6 +868,7 @@ extension CameraRecorder {
             let h = min(size.width, size.height)
             let margin = h * 0.04
 
+            if TrainingSettings.on("feature.logo") {
             // Logo rechtsboven: het Λ°-teken met VENTANA ernaast, met een zachte schaduw.
             let markH = h * 0.055
             let s = markH / 112                       // het teken is 178,25 × 112 groot
@@ -816,8 +886,9 @@ extension CameraRecorder {
             drawMark(origin: CGPoint(x: x0, y: y0), scale: s)
             word.draw(at: CGPoint(x: x0 + markW + gap, y: y0 + (markH - wordSize.height) / 2))
             cg.restoreGState()
+            }
 
-            guard let board else { return }
+            guard let board, TrainingSettings.on("feature.scoreboard") else { return }
             drawScoreboard(board, names: names, at: CGPoint(x: margin, y: margin), unit: h, in: cg)
         }
         guard let image = picture.cgImage else { return nil }

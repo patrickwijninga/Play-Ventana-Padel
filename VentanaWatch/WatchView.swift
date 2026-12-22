@@ -5,7 +5,9 @@ struct WatchView: View {
     @StateObject private var engine = ScoreEngine()
     @StateObject private var link = PhoneLink.shared
     @StateObject private var workout = WorkoutManager()
+    @StateObject private var training = TrainingManager()
     @State private var askStart = false
+    @State private var page = 1
 
     /// Ongeveer de rondingen van het Watch-scherm, zodat de onderste knoppen tot in de hoeken lopen.
     private let screenCorner: CGFloat = 30
@@ -18,11 +20,27 @@ struct WatchView: View {
     }()
 
     var body: some View {
-        TabView {
-            scorePage
-            settingsPage
+        TabView(selection: $page) {
+            // Veeg naar rechts voor de training.
+            if link.config.enabled {
+                TrainingWatchView(training: training, workout: workout, link: link).tag(0)
+            }
+            scorePage.tag(1)
+            settingsPage.tag(2)
         }
         .tabViewStyle(.page(indexDisplayMode: .never))   // geen puntjes onderin: meer ruimte
+        .onAppear { training.config = link.config }
+        .onChange(of: link.config) { _, new in training.config = new }
+        .onChange(of: link.remoteTraining) { _, command in
+            guard let command else { return }
+            link.remoteTraining = nil
+            if command {
+                training.begin(workout: workout, tell: false)
+                page = 0
+            } else {
+                training.finish(workout: workout, tell: false)
+            }
+        }
         .confirmationDialog("Who serves first?", isPresented: $askStart, titleVisibility: .visible) {
             Button(teamName(0)) { startMatch(server: 0) }
             Button(teamName(1)) { startMatch(server: 1) }
@@ -117,16 +135,18 @@ struct WatchView: View {
                     .font(.system(size: 18, weight: .bold))
             }
             .accessibilityLabel(Text("Undo"))
-            actionButton(.ventanaGold, action: highlight) {
+            actionButton(.ventanaGold, bottomTrailing: link.config.showVAR ? nil : screenCorner, action: highlight) {
                 Image(systemName: "star.fill")
                     .font(.system(size: 26, weight: .bold))
                     .foregroundStyle(.black)
             }
             .accessibilityLabel(Text("Save rally"))
-            actionButton(.ventanaViolet, bottomTrailing: screenCorner, action: videoReview) {
-                Text("VAR")
-                    .font(.system(size: 18, weight: .heavy))
-                    .foregroundStyle(.white)
+            if link.config.showVAR {
+                actionButton(.ventanaViolet, bottomTrailing: screenCorner, action: videoReview) {
+                    Text("VAR")
+                        .font(.system(size: 18, weight: .heavy))
+                        .foregroundStyle(.white)
+                }
             }
         }
     }
@@ -193,7 +213,7 @@ struct WatchView: View {
                     }
                 }
 
-                if workout.running {
+                if workout.running && !training.active {
                     Button("Stop workout") { workout.stop() }
                         .tint(.red)
                 }
