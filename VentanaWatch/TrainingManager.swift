@@ -55,6 +55,7 @@ final class TrainingManager: ObservableObject {
     private var heartRates: [[Double]] = []
     private var flushTimer: Timer?
     private var lastAlert = Date.distantPast
+    private weak var workout: WorkoutManager?
 
     // MARK: - Begin en einde
 
@@ -70,10 +71,12 @@ final class TrainingManager: ObservableObject {
         heartRates = []
         if !workout.running { workout.start() }
         if config.strokes { startMotion() }
-        flushTimer = Timer.scheduledTimer(withTimeInterval: 5, repeats: true) { [weak self, weak workout] _ in
+        self.workout = workout
+        flushTimer = Timer.scheduledTimer(withTimeInterval: 5, repeats: true) { [weak self] _ in
             MainActor.assumeIsolated {
-                self?.sampleHeart(workout)
-                self?.flush(workout)
+                guard let self else { return }
+                self.sampleHeart(self.workout)
+                self.flush(self.workout)
             }
         }
         WKInterfaceDevice.current().play(.start)

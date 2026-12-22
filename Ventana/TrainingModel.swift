@@ -18,11 +18,13 @@ final class TrainingModel: ObservableObject {
 
     private let recorder: CameraRecorder
     private let link: WatchLink
-    private var partTask: Task<Void, Never>?
+    private var partTask: Task<Date, Never>?
     private var analysisTask: Task<Void, Never>?
     private var startedRecorder = false
     private var filming = false
     private var partFrom = Date()
+    /// Begin van het laatste stuk van een net gestopte training, zolang dat nog bewaard wordt.
+    private var finishingFrom: Date?
 
     /// Zo lang is een videobestand. Loopt de app vast, dan ben je hooguit dit laatste stuk kwijt.
     private let partLength: TimeInterval = 300
@@ -64,7 +66,7 @@ final class TrainingModel: ObservableObject {
             recorder.setPowerSaver(TrainingSettings.on("training.saver"))
             if startedRecorder { recorder.start() }
             partFrom = max(time, Date().addingTimeInterval(-2))
-            recorder.keepFootage(from: partFrom)
+            recorder.keepFootage(from: finishingFrom ?? partFrom)
             runParts(session.id)
             if let free = CameraRecorder.freeSpaceGB(), free < 12 {
                 status = String(localized: "⚠️ Only \(Int(free)) GB free: room for about \(Int(free / 10 * 60)) min of training")
@@ -85,6 +87,7 @@ final class TrainingModel: ObservableObject {
         update(id) { $0.end = time }
         activeID = nil
         if !fromWatch { _ = link.sendTraining(start: false) }
+        let running = partTask
         partTask?.cancel()
         partTask = nil
         guard filming else {
@@ -93,13 +96,19 @@ final class TrainingModel: ObservableObject {
         }
         if startedRecorder { recorder.stop() }
         savingVideo = true
+        finishingFrom = partFrom
         status = String(localized: "Saving the training video…")
         Task {
+            // Wordt er net een stuk bewaard? Dat eerst laten afmaken.
+            if let next = await running?.value { finishingFrom = next }
             // Even wachten tot het laatste stukje klaar is.
             try? await Task.sleep(for: .seconds(startedRecorder ? 2 : recorder.segmentLength + 2))
-            await savePart(id, until: time)
+            _ = await savePart(id, from: finishingFrom ?? time, until: time)
+            finishingFrom = nil
             // Intussen kan er al een nieuwe training lopen: die heeft zijn eigen beelden nog nodig.
-            if activeID == nil {
+            if activeID != nil {
+                recorder.keepFootage(from: partFrom)
+            } else {
                 recorder.keepFootage(from: nil)
                 recorder.setPowerSaver(false)
             }
@@ -112,20 +121,29 @@ final class TrainingModel: ObservableObject {
     // MARK: - Video in stukken
 
     private func runParts(_ id: String) {
+        var from = partFrom
         partTask = Task {
             while !Task.isCancelled {
                 try? await Task.sleep(for: .seconds(20))
-                if Task.isCancelled { return }
-                if Date().timeIntervalSince(partFrom) >= partLength {
-                    await savePart(id, until: nil)
+                if Task.isCancelled { break }
+                if Date().timeIntervalSince(from) >= partLength {
+                    // In een losse taak, zodat stoppen het bewaren niet halverwege afbreekt.
+                    let begin = from
+                    from = await Task { await self.savePart(id, from: begin, until: nil) }.value
+                    if activeID == id {
+                        partFrom = from
+                        recorder.keepFootage(from: finishingFrom ?? from)
+                    }
                 }
             }
+            return from
         }
     }
 
-    /// Alles wat er sinds het vorige stuk gefilmd is naar een bestand schrijven (zonder opnieuw te comprimeren).
-    private func savePart(_ id: String, until: Date?) async {
-        var from = partFrom
+    /// Alles wat er sinds `begin` gefilmd is naar een bestand schrijven (zonder opnieuw te comprimeren).
+    /// Geeft terug vanaf waar het volgende stuk begint.
+    private func savePart(_ id: String, from begin: Date, until: Date?) async -> Date {
+        var from = begin
         for _ in 0..<50 {
             let name = "part-\(UUID().uuidString.prefix(8)).mp4"
             let out = Self.folder(id).appendingPathComponent(name)
@@ -139,10 +157,7 @@ final class TrainingModel: ObservableObject {
                 break
             }
         }
-        if activeID == id {
-            partFrom = from
-            recorder.keepFootage(from: from)
-        }
+        return from
     }
 
     // MARK: - Van de Watch

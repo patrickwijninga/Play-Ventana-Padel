@@ -159,7 +159,8 @@ enum TrainingAnalyzer {
             guard joints.count >= 6 else { return nil }
             let xs: [Double] = joints.values.map { $0[0] }
             let ys: [Double] = joints.values.map { $0[1] }
-            let x0 = xs.min() ?? 0, x1 = xs.max() ?? 0, y0 = ys.min() ?? 0, y1 = ys.max() ?? 0
+            let x0: Double = xs.min() ?? 0, x1: Double = xs.max() ?? 0
+            let y0: Double = ys.min() ?? 0, y1: Double = ys.max() ?? 0
             let box = CGRect(x: x0, y: y0, width: x1 - x0, height: y1 - y0)
             return DetectedPerson(joints: joints, box: box, shirt: shirt(joints, in: image),
                                   aspect: Double(image.width) / Double(max(image.height, 1)))
@@ -196,7 +197,9 @@ enum TrainingAnalyzer {
         guard let shirt else { return people.max { $0.box.height < $1.box.height } }
         let scored = people.compactMap { p -> (DetectedPerson, Double)? in
             guard let color = p.shirt else { return nil }
-            let c = zip(color, shirt).map { ($0 - $1) * ($0 - $1) }.reduce(0, +).squareRoot()
+            var sum = 0.0
+            for (a, b) in zip(color, shirt) { sum += (a - b) * (a - b) }
+            let c = sum.squareRoot()
             guard c < 0.35 else { return nil }
             var d = 0.0
             if let place {
