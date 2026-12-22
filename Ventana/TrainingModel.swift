@@ -27,7 +27,7 @@ final class TrainingModel: ObservableObject {
     /// Zo lang is een videobestand. Loopt de app vast, dan ben je hooguit dit laatste stuk kwijt.
     private let partLength: TimeInterval = 300
 
-    static let root: URL = {
+    nonisolated static let root: URL = {
         let dir = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
             .appendingPathComponent("Training", isDirectory: true)
         try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
@@ -35,8 +35,8 @@ final class TrainingModel: ObservableObject {
     }()
     private static let learnerFile = root.appendingPathComponent("learner.json")
 
-    static func folder(_ id: String) -> URL { root.appendingPathComponent(id, isDirectory: true) }
-    static func url(_ part: VideoPart, in id: String) -> URL { folder(id).appendingPathComponent(part.file) }
+    nonisolated static func folder(_ id: String) -> URL { root.appendingPathComponent(id, isDirectory: true) }
+    nonisolated static func url(_ part: VideoPart, in id: String) -> URL { folder(id).appendingPathComponent(part.file) }
 
     init(recorder: CameraRecorder, link: WatchLink) {
         self.recorder = recorder

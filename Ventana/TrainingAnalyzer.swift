@@ -149,7 +149,7 @@ enum TrainingAnalyzer {
     static func detect(_ image: CGImage) -> [DetectedPerson] {
         let request = VNDetectHumanBodyPoseRequest()
         guard (try? VNImageRequestHandler(cgImage: image).perform([request])) != nil else { return [] }
-        return (request.results ?? []).compactMap { observation in
+        return (request.results ?? []).compactMap { (observation: VNHumanBodyPoseObservation) -> DetectedPerson? in
             guard let points = try? observation.recognizedPoints(.all) else { return nil }
             var joints: [String: [Double]] = [:]
             for (key, name) in names {
@@ -157,8 +157,10 @@ enum TrainingAnalyzer {
                 if let p = points[key], p.confidence > 0.3 { joints[name] = [Double(p.location.x), 1 - Double(p.location.y)] }
             }
             guard joints.count >= 6 else { return nil }
-            let xs = joints.values.map { $0[0] }, ys = joints.values.map { $0[1] }
-            let box = CGRect(x: xs.min()!, y: ys.min()!, width: xs.max()! - xs.min()!, height: ys.max()! - ys.min()!)
+            let xs: [Double] = joints.values.map { $0[0] }
+            let ys: [Double] = joints.values.map { $0[1] }
+            let x0 = xs.min() ?? 0, x1 = xs.max() ?? 0, y0 = ys.min() ?? 0, y1 = ys.max() ?? 0
+            let box = CGRect(x: x0, y: y0, width: x1 - x0, height: y1 - y0)
             return DetectedPerson(joints: joints, box: box, shirt: shirt(joints, in: image),
                                   aspect: Double(image.width) / Double(max(image.height, 1)))
         }
