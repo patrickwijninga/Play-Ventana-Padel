@@ -11,9 +11,7 @@
         }
       }
     },
-    "%lld" : {
-
-    },
+    "%lld" : {},
     "↩︎ Undone" : {
       "localizations" : {
         "nl" : {
@@ -244,18 +242,10 @@
         }
       }
     },
-    "1" : {
-
-    },
-    "1×" : {
-
-    },
-    "½×" : {
-
-    },
-    "¼×" : {
-
-    },
+    "1" : {},
+    "1×" : {},
+    "½×" : {},
+    "¼×" : {},
     "Add" : {
       "localizations" : {
         "nl" : {
@@ -356,12 +346,8 @@
         }
       }
     },
-    "Camera" : {
-
-    },
-    "Camera 1" : {
-
-    },
+    "Camera" : {},
+    "Camera 1" : {},
     "camera in use by another app" : {
       "localizations" : {
         "nl" : {
@@ -612,9 +598,7 @@
         }
       }
     },
-    "iPad" : {
-
-    },
+    "iPad" : {},
     "Keeps all footage from Start match until the next match, so you can save the whole match with the live score in view (Matches › the match). Uses about 10 GB per hour. Save it before you start a new match." : {
       "localizations" : {
         "nl" : {
@@ -735,9 +719,7 @@
         }
       }
     },
-    "Master" : {
-
-    },
+    "Master" : {},
     "Match" : {
       "localizations" : {
         "nl" : {
@@ -1149,9 +1131,7 @@
         }
       }
     },
-    "Rally" : {
-
-    },
+    "Rally" : {},
     "Read padel bookings from Calendar" : {
       "localizations" : {
         "nl" : {
@@ -1242,9 +1222,7 @@
         }
       }
     },
-    "Score" : {
-
-    },
+    "Score" : {},
     "Scoreboard: %@" : {
       "localizations" : {
         "nl" : {
@@ -1346,9 +1324,7 @@
         }
       }
     },
-    "Start" : {
-
-    },
+    "Start" : {},
     "Start all" : {
       "localizations" : {
         "nl" : {
@@ -1380,7 +1356,14 @@
       }
     },
     "Stop" : {
-
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop"
+          }
+        }
+      }
     },
     "Stop all" : {
       "localizations" : {
@@ -1664,9 +1647,7 @@
         }
       }
     },
-    "VAR" : {
-
-    },
+    "VAR" : {},
     "VAR loading…" : {
       "localizations" : {
         "nl" : {
@@ -1677,12 +1658,8 @@
         }
       }
     },
-    "Ventana" : {
-
-    },
-    "Ventana Master" : {
-
-    },
+    "Ventana" : {},
+    "Ventana Master" : {},
     "Version" : {
       "localizations" : {
         "nl" : {
@@ -1779,6 +1756,1696 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Je blijft in je eigen team bij partners wisselen."
+          }
+        }
+      }
+    },
+    "Training · %lld strokes" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Training · %lld slagen"
+          }
+        }
+      }
+    },
+    "%lld strokes" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld slagen"
+          }
+        }
+      }
+    },
+    "Training" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Training"
+          }
+        }
+      }
+    },
+    "Functions on or off" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Functies aan of uit"
+          }
+        }
+      }
+    },
+    "Knee" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Knie"
+          }
+        }
+      }
+    },
+    "Shoulder" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schouder"
+          }
+        }
+      }
+    },
+    "Elbow" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elleboog"
+          }
+        }
+      }
+    },
+    "You were at the net %lld%% of the time. That is where most points are won." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je stond %lld%% van de tijd aan het net. Daar win je de meeste punten."
+          }
+        }
+      }
+    },
+    "You spent %lld%% in between the net and the back. Choose: move up to the net, or stay back." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je stond %lld%% van de tijd tussen het net en achterin. Kies: door naar het net, of achterin blijven."
+          }
+        }
+      }
+    },
+    "Only %lld%% of the time at the net. Try to move up together after a deep lob." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maar %lld%% van de tijd aan het net. Probeer na een diepe lob samen naar voren te gaan."
+          }
+        }
+      }
+    },
+    "Your knees are almost straight when you hit (about %lld°). Get lower before the ball arrives." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je knieën zijn bijna gestrekt als je slaat (ongeveer %lld°). Zak lager voordat de bal er is."
+          }
+        }
+      }
+    },
+    "You bend your knees well when you hit (about %lld°)." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je gaat goed door je knieën als je slaat (ongeveer %lld°)."
+          }
+        }
+      }
+    },
+    "Your swing was %lld%% slower at the end than at the start. That may be fatigue." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je zwaai was aan het eind %lld%% langzamer dan aan het begin. Dat kan vermoeidheid zijn."
+          }
+        }
+      }
+    },
+    "You kept your swing speed up until the end." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je hield je zwaaisnelheid tot het einde vast."
+          }
+        }
+      }
+    },
+    "Only %lld%% of your strokes were backhands. Plan a backhand drill next time." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maar %lld%% van je slagen was een backhand. Doe de volgende keer een backhandoefening."
+          }
+        }
+      }
+    },
+    "%@: %lld%% faster than in your last trainings." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: %lld%% sneller dan in je vorige trainingen."
+          }
+        }
+      }
+    },
+    "%@: %lld%% slower than in your last trainings." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: %lld%% langzamer dan in je vorige trainingen."
+          }
+        }
+      }
+    },
+    "Forehand" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Forehand"
+          }
+        }
+      }
+    },
+    "Backhand" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backhand"
+          }
+        }
+      }
+    },
+    "Forehand volley" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Forehandvolley"
+          }
+        }
+      }
+    },
+    "Backhand volley" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backhandvolley"
+          }
+        }
+      }
+    },
+    "Bandeja" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bandeja"
+          }
+        }
+      }
+    },
+    "Smash" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smash"
+          }
+        }
+      }
+    },
+    "strokes" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "slagen"
+          }
+        }
+      }
+    },
+    "At the net" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aan het net"
+          }
+        }
+      }
+    },
+    "In between" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ertussenin"
+          }
+        }
+      }
+    },
+    "At the back" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Achterin"
+          }
+        }
+      }
+    },
+    "⚠️ Only %lld GB free: room for about %lld min of training" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⚠️ Nog maar %lld GB vrij: ruimte voor ongeveer %lld min training"
+          }
+        }
+      }
+    },
+    "🎬 Training started" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🎬 Training begonnen"
+          }
+        }
+      }
+    },
+    "Start training on your Watch too, so it can count your strokes" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start de training ook op je Watch, dan telt hij je slagen"
+          }
+        }
+      }
+    },
+    "✅ Training saved" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✅ Training bewaard"
+          }
+        }
+      }
+    },
+    "Saving the training video…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trainingsvideo bewaren…"
+          }
+        }
+      }
+    },
+    "⚠️ Saving video failed: %@" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⚠️ Video bewaren mislukt: %@"
+          }
+        }
+      }
+    },
+    "🎬 iPhone filming" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🎬 iPhone filmt"
+          }
+        }
+      }
+    },
+    "👍 Marked" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "👍 Gemarkeerd"
+          }
+        }
+      }
+    },
+    "👎 Marked" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "👎 Gemarkeerd"
+          }
+        }
+      }
+    },
+    "No access to Photos. Turn it on in Settings › Ventana." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen toegang tot Foto's. Zet dit aan bij Instellingen › Ventana."
+          }
+        }
+      }
+    },
+    "✅ Saved to Photos" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✅ Bewaard in Foto's"
+          }
+        }
+      }
+    },
+    "Start training" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start training"
+          }
+        }
+      }
+    },
+    "Wear the Watch on the arm with the racket. Otherwise it can't recognise your strokes." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Draag de Watch om de arm met het racket. Anders kan hij je slagen niet herkennen."
+          }
+        }
+      }
+    },
+    "Progress" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voortgang"
+          }
+        }
+      }
+    },
+    "Trainings" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trainingen"
+          }
+        }
+      }
+    },
+    "Training settings" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trainingsinstellingen"
+          }
+        }
+      }
+    },
+    "Delete this training and its video?" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deze training en de video verwijderen?"
+          }
+        }
+      }
+    },
+    "Strokes" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slagen"
+          }
+        }
+      }
+    },
+    "Heart rate" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hartslag"
+          }
+        }
+      }
+    },
+    "Last stroke" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laatste slag"
+          }
+        }
+      }
+    },
+    "Stop training" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop training"
+          }
+        }
+      }
+    },
+    "Stroke" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slag"
+          }
+        }
+      }
+    },
+    "Average swing speed in km/h (estimate)" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gemiddelde zwaaisnelheid in km/u (schatting)"
+          }
+        }
+      }
+    },
+    "Not enough of these strokes yet: at least 5 in two trainings." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nog te weinig van deze slagen: minstens 5 in twee trainingen."
+          }
+        }
+      }
+    },
+    "Training deleted" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Training verwijderd"
+          }
+        }
+      }
+    },
+    "Minutes" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minuten"
+          }
+        }
+      }
+    },
+    "Avg. heart rate" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gem. hartslag"
+          }
+        }
+      }
+    },
+    "Top km/h" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Top km/u"
+          }
+        }
+      }
+    },
+    "Energy" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Energie"
+          }
+        }
+      }
+    },
+    "Distance" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afstand"
+          }
+        }
+      }
+    },
+    "Strokes per minute" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slagen per minuut"
+          }
+        }
+      }
+    },
+    "Not enough measurements for tips yet. Analyse the video, or train a bit longer." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nog te weinig metingen voor tips. Analyseer de video, of train wat langer."
+          }
+        }
+      }
+    },
+    "Write a report" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schrijf een verslag"
+          }
+        }
+      }
+    },
+    "Write a new report" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schrijf een nieuw verslag"
+          }
+        }
+      }
+    },
+    "Coach" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coach"
+          }
+        }
+      }
+    },
+    "The report is written by AI on your iPhone and can be wrong." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het verslag is geschreven door AI op je iPhone en kan fouten bevatten."
+          }
+        }
+      }
+    },
+    "No strokes recorded. Was the Watch app running, on the arm with the racket?" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen slagen gemeten. Stond de Watch-app aan, om de arm met het racket?"
+          }
+        }
+      }
+    },
+    "Drill: %@" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oefening: %@"
+          }
+        }
+      }
+    },
+    "Type and speed are estimates from your wrist. Correct a stroke if the type is wrong: Ventana learns from it." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Type en snelheid zijn schattingen vanaf je pols. Klopt het type niet, verbeter het dan: Ventana leert ervan."
+          }
+        }
+      }
+    },
+    "Watching the video… Keep Ventana open, preferably on a charger." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Video bekijken… Houd Ventana open, het liefst aan de lader."
+          }
+        }
+      }
+    },
+    "Analyse posture and position" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Houding en positie analyseren"
+          }
+        }
+      }
+    },
+    "Analyse again" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opnieuw analyseren"
+          }
+        }
+      }
+    },
+    "No video of this training, so posture and position can't be analysed." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen video van deze training, dus houding en positie zijn niet te analyseren."
+          }
+        }
+      }
+    },
+    "Typical knee angle" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kniehoek (doorsnee)"
+          }
+        }
+      }
+    },
+    "Strokes with posture" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slagen met houding"
+          }
+        }
+      }
+    },
+    "You recognised in" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jij herkend in"
+          }
+        }
+      }
+    },
+    "Posture and position" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Houding en positie"
+          }
+        }
+      }
+    },
+    "You were recognised in less than half of the images, so these numbers are not reliable. Put the camera closer, or wear a shirt in a different colour from the others." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je bent in minder dan de helft van de beelden herkend, dus deze cijfers zijn niet betrouwbaar. Zet de camera dichterbij, of draag een andere kleur shirt dan de rest."
+          }
+        }
+      }
+    },
+    "Angles come from a flat image, so compare them with your own earlier strokes, not with exact norms." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De hoeken komen uit een plat beeld. Vergelijk ze dus met je eigen eerdere slagen, niet met exacte normen."
+          }
+        }
+      }
+    },
+    "Marked moments" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gemarkeerde momenten"
+          }
+        }
+      }
+    },
+    "Good moment" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Goed moment"
+          }
+        }
+      }
+    },
+    "Needs work" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kan beter"
+          }
+        }
+      }
+    },
+    "Whole training" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hele training"
+          }
+        }
+      }
+    },
+    "Watch whole training" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hele training bekijken"
+          }
+        }
+      }
+    },
+    "Delete video, keep the numbers" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Video verwijderen, cijfers houden"
+          }
+        }
+      }
+    },
+    "Delete the video of this training?" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De video van deze training verwijderen?"
+          }
+        }
+      }
+    },
+    "Delete video" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwijder video"
+          }
+        }
+      }
+    },
+    "Video" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Video"
+          }
+        }
+      }
+    },
+    "Takes up %@ GB." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neemt %@ GB in."
+          }
+        }
+      }
+    },
+    "Heatmap of your position" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heatmap van je positie"
+          }
+        }
+      }
+    },
+    "All in a row" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alles achter elkaar"
+          }
+        }
+      }
+    },
+    "Play all in a row" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speel alles achter elkaar"
+          }
+        }
+      }
+    },
+    "Fastest 5" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snelste 5"
+          }
+        }
+      }
+    },
+    "Play the fastest 5" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speel de snelste 5"
+          }
+        }
+      }
+    },
+    "Not a stroke" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen slag"
+          }
+        }
+      }
+    },
+    "Type" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Type"
+          }
+        }
+      }
+    },
+    "Swing speed (estimate)" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwaaisnelheid (schatting)"
+          }
+        }
+      }
+    },
+    "Preparation" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voorbereiding"
+          }
+        }
+      }
+    },
+    "Shock at contact" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schok bij raken"
+          }
+        }
+      }
+    },
+    "Watch" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Watch"
+          }
+        }
+      }
+    },
+    "Preparation is the time from standing still to your fastest swing." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voorbereiding is de tijd van stilstand tot je snelste zwaai."
+          }
+        }
+      }
+    },
+    "Posture at contact" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Houding bij het raken"
+          }
+        }
+      }
+    },
+    "Lean of your body" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Helling van je lichaam"
+          }
+        }
+      }
+    },
+    "Feet apart" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voeten uit elkaar"
+          }
+        }
+      }
+    },
+    "Contact height" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raakhoogte"
+          }
+        }
+      }
+    },
+    "Hip or lower" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heup of lager"
+          }
+        }
+      }
+    },
+    "Between hip and shoulder" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tussen heup en schouder"
+          }
+        }
+      }
+    },
+    "Above the head" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boven het hoofd"
+          }
+        }
+      }
+    },
+    "Share" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deel"
+          }
+        }
+      }
+    },
+    "Make video to share" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maak video om te delen"
+          }
+        }
+      }
+    },
+    "No video of this moment" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen video van dit moment"
+          }
+        }
+      }
+    },
+    "Who are you?" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie ben jij?"
+          }
+        }
+      }
+    },
+    "Where is the court?" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Waar ligt de baan?"
+          }
+        }
+      }
+    },
+    "Next" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volgende"
+          }
+        }
+      }
+    },
+    "Analyse" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analyseer"
+          }
+        }
+      }
+    },
+    "Tap yourself in the image. Ventana follows you by the colour of your shirt." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tik op jezelf in het beeld. Ventana volgt je aan de kleur van je shirt."
+          }
+        }
+      }
+    },
+    "Nobody recognised here. Try another moment." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hier is niemand herkend. Probeer een ander moment."
+          }
+        }
+      }
+    },
+    "Moment in the video" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Moment in de video"
+          }
+        }
+      }
+    },
+    "Move the slider to a moment where you are clearly visible." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schuif naar een moment waarop je goed te zien bent."
+          }
+        }
+      }
+    },
+    "Drag the points to the corners of your own half of the court, on the ground. Left and right are as you stand facing the net." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sleep de punten naar de hoeken van je eigen helft, op de grond. Links en rechts zoals je staat met je gezicht naar het net."
+          }
+        }
+      }
+    },
+    "1 · net, left side" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 · net, links"
+          }
+        }
+      }
+    },
+    "2 · net, right side" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2 · net, rechts"
+          }
+        }
+      }
+    },
+    "3 · back wall, right" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3 · achterwand, rechts"
+          }
+        }
+      }
+    },
+    "4 · back wall, left" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4 · achterwand, links"
+          }
+        }
+      }
+    },
+    "A corner may lie outside the image: drag the point to where it would be." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Een hoek mag buiten beeld vallen: sleep het punt naar waar hij zou zijn."
+          }
+        }
+      }
+    },
+    "Skip: posture only" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Overslaan: alleen houding"
+          }
+        }
+      }
+    },
+    "Film the training" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Training filmen"
+          }
+        }
+      }
+    },
+    "Economical filming (30 fps)" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zuinig filmen (30 fps)"
+          }
+        }
+      }
+    },
+    "Save to Photos afterwards" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Na afloop in Foto's bewaren"
+          }
+        }
+      }
+    },
+    "Delete old videos automatically" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oude video's vanzelf verwijderen"
+          }
+        }
+      }
+    },
+    "After %lld days" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Na %lld dagen"
+          }
+        }
+      }
+    },
+    "Economical filming uses less battery and storage and keeps the iPhone cooler. Slow motion looks less smooth." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zuinig filmen kost minder accu en opslag en houdt de iPhone koeler. Slow motion is dan minder vloeiend."
+          }
+        }
+      }
+    },
+    "Recognise strokes" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slagen herkennen"
+          }
+        }
+      }
+    },
+    "Racket in" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Racket in"
+          }
+        }
+      }
+    },
+    "Right hand" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechterhand"
+          }
+        }
+      }
+    },
+    "Left hand" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Linkerhand"
+          }
+        }
+      }
+    },
+    "Sensitivity" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gevoeligheid"
+          }
+        }
+      }
+    },
+    "Low" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laag"
+          }
+        }
+      }
+    },
+    "Normal" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Normaal"
+          }
+        }
+      }
+    },
+    "High" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoog"
+          }
+        }
+      }
+    },
+    "Tap on every stroke" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tikje bij elke slag"
+          }
+        }
+      }
+    },
+    "Learn from my strokes" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leren van mijn slagen"
+          }
+        }
+      }
+    },
+    "Learned examples" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geleerde voorbeelden"
+          }
+        }
+      }
+    },
+    "Forget learned examples" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geleerde voorbeelden wissen"
+          }
+        }
+      }
+    },
+    "Forget all learned examples?" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle geleerde voorbeelden wissen?"
+          }
+        }
+      }
+    },
+    "Forget" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wis"
+          }
+        }
+      }
+    },
+    "Too many strokes counted? Choose Low. Soft volleys missed? Choose High. Ventana learns most from drills: start one on your Watch and hit only that stroke. It starts helping from %lld examples of at least two types." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Telt hij te veel slagen? Kies Laag. Mist hij zachte volleys? Kies Hoog. Ventana leert het meest van oefeningen: start er een op je Watch en sla alleen die slag. Het helpt vanaf %lld voorbeelden van minstens twee types."
+          }
+        }
+      }
+    },
+    "Record heart rate" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hartslag meten"
+          }
+        }
+      }
+    },
+    "Warn on the Watch above a limit" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Waarschuw op de Watch boven een grens"
+          }
+        }
+      }
+    },
+    "Above %lld bpm" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boven %lld slagen per minuut"
+          }
+        }
+      }
+    },
+    "Posture for every stroke" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Houding bij elke slag"
+          }
+        }
+      }
+    },
+    "Position on the court" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Positie op de baan"
+          }
+        }
+      }
+    },
+    "Analysis" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analyse"
+          }
+        }
+      }
+    },
+    "Works on the video after the training, on your iPhone. Nothing is sent to the internet." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Werkt na de training op de video, op je iPhone. Er gaat niets naar internet."
+          }
+        }
+      }
+    },
+    "Tips after the training" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tips na de training"
+          }
+        }
+      }
+    },
+    "Report written by AI" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verslag door AI"
+          }
+        }
+      }
+    },
+    "The AI report needs Apple Intelligence, which is off or not available on this iPhone. The tips do work." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het AI-verslag heeft Apple Intelligence nodig. Dat staat uit of kan niet op deze iPhone. De tips werken wel."
+          }
+        }
+      }
+    },
+    "Watch the last seconds back straight away" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laatste seconden meteen terugkijken"
+          }
+        }
+      }
+    },
+    "Without tapping ⭐" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zonder op ⭐ te tikken"
+          }
+        }
+      }
+    },
+    "About 10 GB per hour" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ongeveer 10 GB per uur"
+          }
+        }
+      }
+    },
+    "Training mode" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trainingsmodus"
+          }
+        }
+      }
+    },
+    "Film, count strokes and analyse" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filmen, slagen tellen en analyseren"
+          }
+        }
+      }
+    },
+    "In the video" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In de video"
+          }
+        }
+      }
+    },
+    "Scoreboard" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scorebord"
+          }
+        }
+      }
+    },
+    "Score in your clips" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stand in je clips"
+          }
+        }
+      }
+    },
+    "Ventana logo" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ventana-logo"
+          }
+        }
+      }
+    },
+    "Top right in your clips" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechtsboven in je clips"
+          }
+        }
+      }
+    },
+    "Screen to black" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scherm op zwart"
+          }
+        }
+      }
+    },
+    "After 30 seconds while filming; saves battery" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Na 30 seconden filmen; spaart de accu"
+          }
+        }
+      }
+    },
+    "If the lights flicker in your video" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als de lampen flikkeren in je video"
+          }
+        }
+      }
+    },
+    "Place, time and players" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plaats, tijd en spelers"
+          }
+        }
+      }
+    },
+    "Functions" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Functies"
           }
         }
       }

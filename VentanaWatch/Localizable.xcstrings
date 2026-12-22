@@ -11,9 +11,7 @@
         }
       }
     },
-    "★ STAR POINT" : {
-
-    },
+    "★ STAR POINT" : {},
     "⚠️ Not connected yet" : {
       "localizations" : {
         "nl" : {
@@ -124,9 +122,7 @@
         }
       }
     },
-    "Golden point" : {
-
-    },
+    "Golden point" : {},
     "iPhone out of range" : {
       "localizations" : {
         "nl" : {
@@ -310,15 +306,213 @@
         }
       }
     },
-    "VAR" : {
-
-    },
+    "VAR" : {},
     "Who serves first?" : {
       "localizations" : {
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Wie serveert eerst?"
+          }
+        }
+      }
+    },
+    "Forehand" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Forehand"
+          }
+        }
+      }
+    },
+    "Backhand" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backhand"
+          }
+        }
+      }
+    },
+    "Forehand volley" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Forehandvolley"
+          }
+        }
+      }
+    },
+    "Backhand volley" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backhandvolley"
+          }
+        }
+      }
+    },
+    "Bandeja" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bandeja"
+          }
+        }
+      }
+    },
+    "Smash" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smash"
+          }
+        }
+      }
+    },
+    "strokes" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "slagen"
+          }
+        }
+      }
+    },
+    "Stop training?" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Training stoppen?"
+          }
+        }
+      }
+    },
+    "Stop" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop"
+          }
+        }
+      }
+    },
+    "Training" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Training"
+          }
+        }
+      }
+    },
+    "Start training" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start training"
+          }
+        }
+      }
+    },
+    "Wear the Watch on your left arm: the arm with the racket." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Draag de Watch om je linkerarm: de arm met het racket."
+          }
+        }
+      }
+    },
+    "Wear the Watch on your right arm: the arm with the racket." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Draag de Watch om je rechterarm: de arm met het racket."
+          }
+        }
+      }
+    },
+    "Stop drill" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop oefening"
+          }
+        }
+      }
+    },
+    "No motion sensor" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen bewegingssensor"
+          }
+        }
+      }
+    },
+    "Mark as good" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markeer als goed"
+          }
+        }
+      }
+    },
+    "Mark as needs work" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markeer als kan beter"
+          }
+        }
+      }
+    },
+    "Start drill" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start oefening"
+          }
+        }
+      }
+    },
+    "Stop training" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop training"
+          }
+        }
+      }
+    },
+    "Drill" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oefening"
           }
         }
       }
