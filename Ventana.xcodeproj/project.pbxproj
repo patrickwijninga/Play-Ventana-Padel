@@ -36,6 +36,7 @@
 		C85A619564F7A3D06D1F638C /* StrokeCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 003AFF8C99C8C654465BC39C /* StrokeCore.swift */; };
 		DC0A1A4C31FF7EB224913BD5 /* TrainingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B25FCC50524F823050AEA391 /* TrainingManager.swift */; };
 		3E586AA08FA510C5DDB03FB4 /* TrainingWatchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97480236870446F221202248 /* TrainingWatchView.swift */; };
+		511259C3344380A7E5BB7AC0 /* TrainingDemo.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE59CD9E1915960BBD06EE52 /* TrainingDemo.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -96,6 +97,7 @@
 		003AFF8C99C8C654465BC39C /* StrokeCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrokeCore.swift; sourceTree = "<group>"; };
 		B25FCC50524F823050AEA391 /* TrainingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingManager.swift; sourceTree = "<group>"; };
 		97480236870446F221202248 /* TrainingWatchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingWatchView.swift; sourceTree = "<group>"; };
+		BE59CD9E1915960BBD06EE52 /* TrainingDemo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingDemo.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -149,6 +151,7 @@
 				CF318A568005DB37345CDE76 /* PhoneView.swift */,
 				38942FC484A273E253F556D6 /* ReplayView.swift */,
 				7385BCEDB3A94870161A401D /* RootView.swift */,
+				BE59CD9E1915960BBD06EE52 /* TrainingDemo.swift */,
 				15277F8A86831472DF18981C /* TrainingViews.swift */,
 				66CF9336ACC600FACC7A88E1 /* TrainingCoach.swift */,
 				93D46879E9900F63B16CFC4D /* TrainingAnalyzer.swift */,
@@ -312,6 +315,7 @@
 				E54912DF574814B32994037E /* PhoneView.swift in Sources */,
 				2B5E718E89F853D24F6CBD25 /* ReplayView.swift in Sources */,
 				C5FB9F91A236805AC54DFF85 /* RootView.swift in Sources */,
+				511259C3344380A7E5BB7AC0 /* TrainingDemo.swift in Sources */,
 				E462831648F3EF62A90FC9DB /* TrainingViews.swift in Sources */,
 				D66E291C4E97F22BCF31E59F /* TrainingCoach.swift in Sources */,
 				258697C8E9988C9171BDAC7A /* TrainingAnalyzer.swift in Sources */,

@@ -28,8 +28,33 @@ jobs:
             echo "exit $?"
             grep -E "error:|warning:|BUILD (SUCCEEDED|FAILED)" /tmp/build.log | sort -u | sed "s#$PWD/##" | head -80
             grep -E "error:|BUILD" /tmp/build.log | head -1 >/dev/null || tail -30 /tmp/build.log
+            echo "== schermen"
+            mkdir -p shots
+            xcodebuild build -project Ventana.xcodeproj -scheme Ventana -configuration Debug \
+              -destination 'generic/platform=iOS Simulator' -derivedDataPath /tmp/ds CODE_SIGNING_ALLOWED=NO ARCHS=arm64 > /tmp/sim.log 2>&1
+            grep -E "error:|BUILD (SUCC|FAIL)" /tmp/sim.log | sort -u | head
+            APP=$(find /tmp/ds/Build/Products -maxdepth 2 -name Ventana.app | head -1)
+            ID=$(xcrun simctl list devices available | grep -E "iPhone 1[67] Pro \(" | tail -1 | grep -oE "[0-9A-F-]{36}")
+            xcrun simctl boot $ID; xcrun simctl bootstatus $ID > /dev/null
+            xcrun simctl install $ID "$APP"
+            xcrun simctl privacy $ID grant all nl.patrickwijninga.Ventana
+            for s in home detail strokes stroke settings features setup phone; do
+              xcrun simctl terminate $ID nl.patrickwijninga.Ventana 2>/dev/null
+              SIMCTL_CHILD_VENTANA_DEMO=$s xcrun simctl launch $ID nl.patrickwijninga.Ventana -AppleLanguages "(nl)" -AppleLocale nl_NL
+              sleep 7; xcrun simctl io $ID screenshot --type=jpeg shots/$s.jpg > /dev/null 2>&1
+            done
+            WAPP=$(find /tmp/ds/Build/Products -maxdepth 2 -name "Ventana Watch App.app" | head -1)
+            WID=$(xcrun simctl list devices available | grep -E "Apple Watch Series .*46mm" | tail -1 | grep -oE "[0-9A-F-]{36}")
+            xcrun simctl shutdown $ID; xcrun simctl boot $WID; xcrun simctl bootstatus $WID > /dev/null
+            xcrun simctl install $WID "$WAPP"
+            for pg in 0 1; do
+              xcrun simctl terminate $WID nl.patrickwijninga.Ventana.watchkitapp 2>/dev/null
+              SIMCTL_CHILD_VENTANA_PAGE=$pg xcrun simctl launch $WID nl.patrickwijninga.Ventana.watchkitapp -AppleLanguages "(nl)"
+              sleep 8; xcrun simctl io $WID screenshot --type=jpeg shots/watch$pg.jpg > /dev/null 2>&1
+            done
+            ls shots; ls ~/Library/Logs/DiagnosticReports | grep -i ventana
           } > report.txt 2>&1 || true
           cat report.txt
           git config user.name ci && git config user.email ci@localhost
-          git checkout --orphan ci-report && git rm -rfq --cached . && git add -f report.txt
+          git checkout --orphan ci-report && git rm -rfq --cached . && git add -f report.txt shots
           git commit -qm "rapport $GITHUB_SHA" && git push -f origin ci-report:ci-${{ matrix.os }}

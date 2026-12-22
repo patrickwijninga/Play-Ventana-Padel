@@ -9,18 +9,26 @@ struct RootView: View {
 
     var body: some View {
         Group {
-            switch PeerLink.Role(rawValue: roleRaw) {
-            case .camera?:
-                PhoneView()
-            case .master?:
-                MasterView()
-            case nil:
-                RolePickerView(roleRaw: $roleRaw)
-            }
+            #if DEBUG
+            if let screen = TrainingDemo.screen { TrainingDemo(screen: screen) } else { main }
+            #else
+            main
+            #endif
         }
         // Donker met goud, zoals playventana.nl.
         .preferredColorScheme(.dark)
         .tint(.ventanaGold)
+    }
+
+    @ViewBuilder private var main: some View {
+        switch PeerLink.Role(rawValue: roleRaw) {
+        case .camera?:
+            PhoneView()
+        case .master?:
+            MasterView()
+        case nil:
+            RolePickerView(roleRaw: $roleRaw)
+        }
     }
 }
 

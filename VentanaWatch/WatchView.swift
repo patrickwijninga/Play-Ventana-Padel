@@ -7,7 +7,11 @@ struct WatchView: View {
     @StateObject private var workout = WorkoutManager()
     @StateObject private var training = TrainingManager()
     @State private var askStart = false
+    #if DEBUG
+    @State private var page = Int(ProcessInfo.processInfo.environment["VENTANA_PAGE"] ?? "") ?? 1
+    #else
     @State private var page = 1
+    #endif
 
     /// Ongeveer de rondingen van het Watch-scherm, zodat de onderste knoppen tot in de hoeken lopen.
     private let screenCorner: CGFloat = 30
